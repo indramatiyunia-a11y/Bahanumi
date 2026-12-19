@@ -1,0 +1,800 @@
+{"at":"2026-12-15T10:49:48.950Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E3/F3"}
+{"at":"2026-12-15T10:51:10.006Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-15T10:53:16.044Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T10:56:43.999Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T10:57:49.198Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-15T10:58:35.277Z","arah":"NAIK","nilai":0.469,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T11:00:20.368Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-15T11:03:58.725Z","arah":"NAIK","nilai":0.399,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D3/E2/F3"}
+{"at":"2026-12-15T11:04:42.693Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E3/F3"}
+{"at":"2026-12-15T11:07:37.596Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-15T11:09:04.614Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D3/E3/F3"}
+{"at":"2026-12-15T11:17:36.768Z","arah":"TURUN","nilai":-0.64,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T11:19:01.595Z","arah":"TURUN","nilai":-0.65,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T11:20:28.295Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-15T11:24:59.146Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C2/D5/E2/F3"}
+{"at":"2026-12-15T11:26:25.773Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-15T11:28:45.293Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T11:31:11.623Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-15T11:43:11.654Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-15T11:47:19.984Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T11:50:45.045Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-15T11:53:10.448Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T11:57:38.493Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T12:02:36.637Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T12:06:35.784Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T12:10:07.641Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T12:13:15.654Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-15T12:14:16.964Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T12:14:54.721Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T12:17:42.332Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T12:20:48.813Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T12:22:33.725Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-15T12:24:02.799Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T12:27:19.132Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T12:28:44.393Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T12:32:08.057Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D3/E2/F4"}
+{"at":"2026-12-15T12:33:54.182Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T12:36:27.601Z","arah":"TURUN","nilai":-0.63,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T12:42:12.623Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T12:48:03.593Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T12:57:56.231Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T13:07:55.499Z","arah":"NAIK","nilai":0.469,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A10/B5/C2/D4/E2/F4"}
+{"at":"2026-12-15T13:13:42.492Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T13:23:13.148Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T13:23:56.942Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E3/F4"}
+{"at":"2026-12-15T13:29:46.244Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T13:34:38.382Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T13:40:45.856Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-15T13:47:55.444Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T13:53:18.371Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-15T14:02:01.797Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-15T14:11:11.553Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-15T14:15:03.446Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-15T14:15:47.583Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-15T14:18:34.351Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T14:24:46.904Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F2"}
+{"at":"2026-12-15T14:27:13.426Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-15T14:31:59.798Z","arah":"TURUN","nilai":-0.65,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F2"}
+{"at":"2026-12-15T14:33:28.689Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F4"}
+{"at":"2026-12-15T14:35:14.484Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-15T14:37:45.578Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-15T14:39:15.691Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T14:40:39.816Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-15T14:41:26.037Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-15T14:44:59.373Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D5/E3/F3"}
+{"at":"2026-12-15T14:47:09.215Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T14:47:48.637Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-15T14:48:28.643Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T14:49:58.466Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T14:50:40.423Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-15T14:52:18.175Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T14:54:04.232Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T14:54:50.428Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T14:55:36.285Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T14:57:09.015Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T14:57:52.708Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D5/E2/F4"}
+{"at":"2026-12-15T14:58:28.527Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D5/E2/F3"}
+{"at":"2026-12-15T14:59:10.451Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-15T15:01:21.245Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T15:01:42.580Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T15:02:20.988Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T15:03:49.246Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T15:07:14.874Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T15:08:03.775Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T15:08:52.546Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T15:09:28.518Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T15:13:02.002Z","arah":"NAIK","nilai":0.462,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T15:14:28.839Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T15:15:33.941Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-15T15:17:55.055Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T15:21:10.602Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-15T15:21:46.683Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T15:22:34.889Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T15:24:34.804Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T15:27:58.497Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T15:29:10.556Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T15:29:38.485Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T15:31:25.309Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T15:36:07.000Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T15:37:35.382Z","arah":"NAIK","nilai":0.399,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T15:39:43.303Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-15T15:42:11.394Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T15:43:39.574Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-15T15:45:09.083Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-15T15:46:25.372Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-15T15:49:51.494Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T15:53:56.272Z","arah":"TURUN","nilai":-0.58,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T15:56:17.806Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T16:01:43.810Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-15T16:03:53.033Z","arah":"NAIK","nilai":0.455,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-15T16:07:03.035Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D3/E3/F3"}
+{"at":"2026-12-15T16:08:17.777Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T16:09:01.399Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T16:09:41.123Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T16:11:33.776Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T16:15:12.891Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T16:20:01.815Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-15T16:22:24.947Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-15T16:28:09.038Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T16:40:09.065Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-15T16:49:35.522Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E3/F3"}
+{"at":"2026-12-15T17:01:31.739Z","arah":"NAIK","nilai":0.455,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T17:01:59.049Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-15T17:11:09.202Z","arah":"TURUN","nilai":-0.66,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-15T17:23:09.256Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T17:28:39.402Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T17:40:39.476Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-15T17:46:35.860Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T17:58:35.888Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E3/F4"}
+{"at":"2026-12-15T18:06:21.438Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T18:18:21.475Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T18:27:20.690Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-15T18:39:20.719Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-15T18:46:11.107Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-15T18:58:11.151Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T18:59:56.129Z","arah":"TURUN","nilai":-0.64,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T19:00:50.731Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-15T19:12:50.790Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T19:20:38.874Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-15T19:32:38.955Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T19:35:47.614Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-15T19:47:47.659Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T19:50:56.344Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T20:02:56.390Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F4"}
+{"at":"2026-12-15T20:06:08.892Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T20:16:15.850Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T20:28:15.879Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T20:31:24.574Z","arah":"NAIK","nilai":0.399,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T20:41:34.742Z","arah":"NAIK","nilai":0.469,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-15T20:51:47.166Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T21:03:47.239Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-15T21:07:02.191Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T21:19:02.259Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E3/F3"}
+{"at":"2026-12-15T21:22:10.591Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D3/E2/F4"}
+{"at":"2026-12-15T21:34:10.675Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T21:37:21.373Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-15T21:49:21.481Z","arah":"TURUN","nilai":-0.66,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T21:52:30.764Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T21:57:39.488Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T22:08:01.369Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-15T22:20:01.404Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-15T22:20:37.480Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T22:26:14.884Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-15T22:38:14.943Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-15T22:43:24.538Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T22:55:24.587Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T23:04:18.927Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-15T23:08:40.361Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T23:18:54.489Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T23:30:54.519Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-15T23:33:20.662Z","arah":"NAIK","nilai":0.462,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-15T23:45:20.707Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-15T23:51:12.259Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T00:03:12.350Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T00:04:52.989Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T00:15:08.939Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T00:25:25.631Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T00:35:29.914Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T00:36:14.310Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T00:44:08.855Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-16T00:46:01.659Z","arah":"NAIK","nilai":0.462,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T00:51:28.945Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T01:03:29.045Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F4"}
+{"at":"2026-12-16T01:11:26.291Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T01:16:32.724Z","arah":"NAIK","nilai":0.455,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T01:26:23.547Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T01:38:23.775Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-16T01:42:02.246Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T01:50:09.611Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T01:57:32.846Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T02:09:33.137Z","arah":"NAIK","nilai":0.469,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T02:11:38.018Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T02:23:38.059Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T02:26:23.621Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T02:33:02.065Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T02:44:40.199Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-16T02:53:18.393Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T03:03:31.537Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T03:12:36.815Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T03:23:15.794Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D5/E2/F3"}
+{"at":"2026-12-16T03:29:28.484Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E3/F4"}
+{"at":"2026-12-16T03:38:47.738Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-16T03:47:32.749Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T03:54:44.502Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T04:00:24.242Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T04:10:04.011Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T04:20:05.904Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-16T04:31:36.883Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T04:43:36.918Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D5/E2/F3"}
+{"at":"2026-12-16T04:45:30.183Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T04:57:30.229Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T05:04:48.700Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T05:16:48.735Z","arah":"TURUN","nilai":-0.63,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T05:20:53.133Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T05:30:52.773Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T05:41:44.389Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T05:46:58.988Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T05:50:52.491Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T05:57:01.792Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T06:07:09.877Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-16T06:15:48.732Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-16T06:22:13.038Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-16T06:34:13.079Z","arah":"TURUN","nilai":-0.65,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-16T06:34:48.703Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-16T06:46:48.739Z","arah":"TURUN","nilai":-0.58,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-16T06:48:08.842Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-16T06:57:02.170Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F2"}
+{"at":"2026-12-16T07:04:19.591Z","arah":"TURUN","nilai":-0.67,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T07:13:47.838Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T07:25:47.899Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T07:31:16.078Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D3/E2/F3"}
+{"at":"2026-12-16T07:39:17.643Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T07:49:25.757Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T08:01:25.798Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T08:02:23.759Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T08:14:23.796Z","arah":"NAIK","nilai":0.455,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T08:15:05.757Z","arah":"NAIK","nilai":0.49,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T08:20:20.852Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-16T08:32:20.882Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T08:33:58.330Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T08:45:42.529Z","arah":"NAIK","nilai":0.462,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T08:54:44.806Z","arah":"NAIK","nilai":0.483,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-16T09:01:38.708Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T09:11:17.945Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T09:11:52.311Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T09:22:30.259Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T09:31:58.116Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T09:37:32.320Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T09:39:29.611Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T09:47:53.253Z","arah":"TURUN","nilai":-0.63,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T09:53:05.824Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D3/E2/F3"}
+{"at":"2026-12-16T10:02:30.381Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T10:08:06.797Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T10:13:07.986Z","arah":"TURUN","nilai":-0.65,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T10:18:46.038Z","arah":"TURUN","nilai":-0.65,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T10:25:00.291Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-16T10:28:34.081Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T10:40:34.184Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T10:43:08.969Z","arah":"TURUN","nilai":-0.58,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T10:53:55.244Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T11:03:27.283Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T11:09:40.291Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T11:17:44.372Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T11:28:07.405Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T11:30:45.860Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T11:33:00.879Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T11:41:38.687Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T11:49:57.615Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T11:59:40.100Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D5/E2/F2"}
+{"at":"2026-12-16T12:05:26.719Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T12:15:01.585Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T12:19:38.670Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T12:25:58.755Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T12:32:20.197Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T12:39:48.896Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T12:49:08.545Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T13:01:08.584Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T13:05:06.588Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T13:11:38.758Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D3/E3/F4"}
+{"at":"2026-12-16T13:23:14.695Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T13:32:19.124Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T13:39:07.290Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C2/D3/E2/F3"}
+{"at":"2026-12-16T13:42:40.623Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T13:49:02.181Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T13:50:33.588Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T13:52:53.022Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T13:58:16.550Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D5/E2/F3"}
+{"at":"2026-12-16T14:06:38.277Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T14:13:52.932Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D5/E2/F3"}
+{"at":"2026-12-16T14:19:34.806Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T14:25:05.626Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T14:31:19.692Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T14:34:55.808Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T14:44:14.058Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T14:50:15.690Z","arah":"NAIK","nilai":0.455,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T14:51:48.035Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T14:59:59.476Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D3/E2/F4"}
+{"at":"2026-12-16T15:03:49.216Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D5/E2/F3"}
+{"at":"2026-12-16T15:10:33.337Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T15:12:07.197Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T15:16:31.860Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T15:21:33.229Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-16T15:24:49.967Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T15:29:20.818Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T15:35:09.781Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D3/E2/F3"}
+{"at":"2026-12-16T15:38:48.960Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T15:45:13.128Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D3/E2/F3"}
+{"at":"2026-12-16T15:49:37.193Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-16T16:00:29.594Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-16T16:04:41.681Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T16:09:56.745Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T16:16:25.261Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T16:22:41.216Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T16:33:09.201Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T16:37:36.096Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T16:49:36.177Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T16:50:23.326Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T17:02:23.354Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T17:02:57.840Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T17:14:57.894Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T17:18:43.820Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D3/E3/F3"}
+{"at":"2026-12-16T17:28:42.923Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T17:39:29.840Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T17:47:50.915Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T17:50:24.922Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T17:58:02.707Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T18:07:34.754Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T18:10:52.984Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T18:18:05.130Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-16T18:25:41.032Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T18:31:41.542Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T18:38:00.734Z","arah":"TURUN","nilai":-0.64,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T18:41:05.690Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T18:42:34.673Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T18:53:22.693Z","arah":"TURUN","nilai":-0.64,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T19:01:21.661Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T19:07:10.271Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T19:13:04.768Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T19:25:04.805Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T19:26:16.187Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T19:31:55.460Z","arah":"TURUN","nilai":-0.69,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T19:39:12.258Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T19:45:42.624Z","arah":"TURUN","nilai":-0.64,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T19:51:44.888Z","arah":"TURUN","nilai":-0.63,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T19:55:41.841Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T20:00:58.292Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D3/E3/F3"}
+{"at":"2026-12-16T20:06:05.219Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D3/E2/F4"}
+{"at":"2026-12-16T20:08:40.766Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T20:12:52.659Z","arah":"TURUN","nilai":-0.63,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T20:15:32.465Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T20:21:49.147Z","arah":"TURUN","nilai":-0.67,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D5/E3/F3"}
+{"at":"2026-12-16T20:26:46.525Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T20:35:40.053Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T20:42:12.917Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T20:44:10.747Z","arah":"TURUN","nilai":-0.58,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T20:49:06.329Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T20:51:57.914Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T20:56:25.742Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T21:01:51.514Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T21:09:33.696Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T21:13:29.611Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T21:15:35.117Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T21:20:17.009Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T21:22:42.605Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T21:23:56.848Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T21:28:53.957Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T21:32:06.179Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-16T21:33:48.908Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T21:37:07.206Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T21:41:10.437Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T21:44:27.477Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-16T21:46:49.140Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T21:57:02.628Z","arah":"NAIK","nilai":0.392,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T22:01:40.846Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T22:03:38.966Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T22:09:49.813Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T22:17:01.927Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T22:22:53.349Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T22:28:55.857Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T22:29:46.372Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-16T22:33:25.825Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T22:41:49.459Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T22:48:26.816Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T22:52:36.796Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T22:56:57.622Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T22:58:33.159Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T23:04:59.736Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T23:09:45.933Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T23:14:56.190Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T23:16:14.053Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T23:20:31.396Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T23:26:29.604Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T23:29:10.548Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T23:30:46.470Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T23:33:24.531Z","arah":"TURUN","nilai":-0.58,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T23:37:52.296Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T23:39:13.569Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-16T23:44:40.515Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-16T23:46:55.546Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-16T23:50:51.207Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-16T23:56:26.559Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-16T23:59:25.363Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T00:01:25.496Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T00:04:21.402Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-17T00:11:27.390Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D5/E2/F3"}
+{"at":"2026-12-17T00:13:44.455Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T00:17:48.981Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T00:22:34.704Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T00:23:21.782Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T00:33:10.619Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T00:38:12.294Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T00:46:48.289Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T00:58:48.328Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T00:59:47.595Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T01:08:37.848Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T01:14:22.216Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T01:16:37.319Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T01:23:14.250Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T01:25:21.813Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T01:29:01.312Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T01:34:35.214Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T01:38:42.544Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T01:40:58.919Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T01:45:09.479Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T01:46:31.751Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-17T01:48:00.381Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T01:54:50.504Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-17T02:00:26.986Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T02:08:55.677Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T02:48:26.711Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T02:49:10.194Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-17T02:50:22.133Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T03:02:22.162Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T03:10:25.521Z","arah":"NAIK","nilai":0.476,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T03:22:25.562Z","arah":"NAIK","nilai":0.49,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T03:28:34.184Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T03:32:19.433Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-17T03:38:12.999Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T03:50:13.036Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T03:57:58.240Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T04:09:46.780Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T04:19:48.378Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T04:24:45.080Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-17T04:36:45.133Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T04:38:26.458Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T04:45:55.674Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T04:55:49.008Z","arah":"NAIK","nilai":0.469,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T05:05:22.064Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-17T05:15:27.270Z","arah":"TURUN","nilai":-0.58,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T05:20:33.214Z","arah":"NAIK","nilai":0.455,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T05:27:47.766Z","arah":"NAIK","nilai":0.399,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T05:36:52.486Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T05:45:32.237Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T05:52:02.054Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T06:03:27.066Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T06:06:28.367Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"NETRAL","nHidup":"A12/B5/C3/D4/E1/F3"}
+{"at":"2026-12-17T06:12:03.650Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-17T06:21:45.165Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T06:30:31.482Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T06:42:04.495Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-17T06:51:00.798Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T06:58:15.761Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T07:07:50.242Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T07:18:00.796Z","arah":"TURUN","nilai":-0.63,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T07:24:13.353Z","arah":"TURUN","nilai":-0.66,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-17T07:33:59.000Z","arah":"NAIK","nilai":0.35,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-17T07:42:39.763Z","arah":"NAIK","nilai":0.388,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T07:51:18.798Z","arah":"NAIK","nilai":0.35,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T07:58:56.077Z","arah":"TURUN","nilai":-0.201,"vonis":"SINYAL TIPIS TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T08:10:47.016Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-17T08:13:12.764Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T08:24:08.896Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T08:36:08.974Z","arah":"TURUN","nilai":-0.165,"vonis":"SINYAL TIPIS TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T08:37:07.636Z","arah":"NAIK","nilai":0.357,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T08:42:49.666Z","arah":"NAIK","nilai":0.357,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T08:43:58.009Z","arah":"NAIK","nilai":0.357,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T08:55:19.057Z","arah":"NAIK","nilai":0.357,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T09:07:19.089Z","arah":"NAIK","nilai":0.357,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D5/E2/F3"}
+{"at":"2026-12-17T09:16:40.120Z","arah":"NAIK","nilai":0.357,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T09:28:40.150Z","arah":"NAIK","nilai":0.357,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T09:33:31.091Z","arah":"NAIK","nilai":0.384,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T09:45:31.121Z","arah":"NAIK","nilai":0.357,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-17T09:52:28.786Z","arah":"TURUN","nilai":-0.17,"vonis":"SINYAL TIPIS TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T10:04:28.820Z","arah":"NAIK","nilai":0.357,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T10:05:35.934Z","arah":"NAIK","nilai":0.357,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T10:17:35.993Z","arah":"NAIK","nilai":0.357,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T10:21:04.161Z","arah":"NAIK","nilai":0.357,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D3/E3/F3"}
+{"at":"2026-12-17T10:33:04.205Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T10:36:00.304Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T10:46:03.825Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T10:54:41.929Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-17T11:01:45.028Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T11:13:45.097Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T11:16:42.902Z","arah":"NAIK","nilai":0.504,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T11:28:42.937Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T11:33:09.217Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-17T11:43:15.112Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T11:45:29.563Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T11:57:29.618Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T12:00:44.375Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T12:12:44.407Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T12:22:36.275Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T12:34:36.303Z","arah":"TURUN","nilai":-0.65,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T12:43:07.572Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-17T12:55:07.603Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T13:03:33.806Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T13:15:33.911Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-17T13:27:33.913Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T13:28:51.349Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T13:36:07.510Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T13:37:15.866Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T13:47:30.013Z","arah":"TURUN","nilai":-0.63,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T13:48:42.498Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-17T13:52:46.851Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-17T13:54:19.795Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T14:04:39.092Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T14:16:15.265Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T14:16:51.676Z","arah":"TURUN","nilai":-0.65,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T14:18:09.252Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T14:25:49.501Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D5/E2/F3"}
+{"at":"2026-12-17T14:34:43.299Z","arah":"TURUN","nilai":-0.64,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T14:41:17.713Z","arah":"TURUN","nilai":-0.64,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D3/E2/F3"}
+{"at":"2026-12-17T14:43:56.622Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C2/D4/E2/F4"}
+{"at":"2026-12-17T14:55:56.712Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T14:59:54.508Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-17T15:09:07.273Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T15:15:00.888Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T15:27:01.270Z","arah":"TURUN","nilai":-0.65,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T15:29:09.091Z","arah":"NAIK","nilai":0.399,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T15:41:09.121Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T15:41:35.498Z","arah":"TURUN","nilai":-0.66,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D5/E3/F3"}
+{"at":"2026-12-17T15:53:05.843Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T16:05:05.874Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T16:06:58.769Z","arah":"TURUN","nilai":-0.63,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T16:07:59.595Z","arah":"TURUN","nilai":-0.67,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T16:18:38.386Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C2/D4/E2/F3"}
+{"at":"2026-12-17T16:30:38.419Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-17T16:33:22.022Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-17T16:45:22.053Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T16:48:37.013Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T17:00:37.048Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T17:01:40.636Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T17:13:40.680Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T17:17:05.199Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-17T17:24:02.693Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T17:24:56.690Z","arah":"TURUN","nilai":-0.63,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T17:35:48.720Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T17:47:48.759Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T17:49:42.105Z","arah":"TURUN","nilai":-0.63,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T17:59:06.082Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T18:11:06.117Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T18:17:08.863Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T18:29:08.896Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T18:30:12.984Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T18:40:20.207Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-17T18:49:38.270Z","arah":"TURUN","nilai":-0.71,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T18:57:37.813Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-17T19:06:47.203Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-17T19:18:47.238Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-17T19:20:45.521Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T19:26:03.361Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D3/E2/F3"}
+{"at":"2026-12-17T19:36:20.037Z","arah":"NAIK","nilai":0.455,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T19:41:16.614Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T19:47:30.111Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T19:50:23.418Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T19:51:55.861Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C2/D4/E2/F3"}
+{"at":"2026-12-17T19:57:07.279Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T19:59:50.720Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T20:07:13.996Z","arah":"NAIK","nilai":0.462,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T20:08:48.780Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T20:11:54.778Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T20:14:49.252Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T20:22:56.646Z","arah":"TURUN","nilai":-0.65,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-17T20:29:56.455Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T20:32:31.304Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T20:36:08.379Z","arah":"NAIK","nilai":0.399,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-17T20:42:48.283Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T20:47:45.715Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-17T20:53:42.929Z","arah":"NAIK","nilai":0.455,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T21:00:32.173Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T21:03:31.310Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T21:10:45.045Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T21:14:19.673Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T21:21:56.404Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T21:24:48.932Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T21:36:49.002Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-17T21:39:09.108Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T21:51:09.147Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-17T21:54:23.745Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D5/E2/F4"}
+{"at":"2026-12-17T22:05:01.898Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-17T22:17:01.934Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-17T22:18:41.180Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-17T22:30:22.183Z","arah":"NAIK","nilai":0.399,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T22:40:34.749Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T22:45:33.671Z","arah":"TURUN","nilai":-0.64,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-17T22:50:31.726Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E1/F4"}
+{"at":"2026-12-17T22:55:54.238Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A10/B4/C3/D4/E2/F3"}
+{"at":"2026-12-17T23:01:05.598Z","arah":"TURUN","nilai":-0.63,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B4/C3/D4/E2/F3"}
+{"at":"2026-12-17T23:11:33.875Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D5/E2/F3"}
+{"at":"2026-12-17T23:21:02.781Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B3/C4/D4/E3/F3"}
+{"at":"2026-12-17T23:29:56.658Z","arah":"TURUN","nilai":-0.67,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B4/C4/D4/E2/F3"}
+{"at":"2026-12-17T23:37:26.245Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B3/C3/D4/E2/F2"}
+{"at":"2026-12-17T23:42:12.794Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B4/C4/D4/E3/F3"}
+{"at":"2026-12-17T23:42:48.020Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B4/C3/D4/E1/F2"}
+{"at":"2026-12-17T23:48:13.038Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A8/B5/C3/D4/E1/F3"}
+{"at":"2026-12-17T23:57:37.440Z","arah":"TURUN","nilai":-0.66,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T00:02:53.277Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T00:05:12.226Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-18T00:09:26.785Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T00:15:08.864Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T00:16:51.039Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T00:28:51.078Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T00:29:35.530Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-18T00:34:30.804Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T00:44:32.327Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T00:54:01.214Z","arah":"TURUN","nilai":-0.66,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T01:00:41.317Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T01:06:27.922Z","arah":"NAIK","nilai":0.462,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T01:12:16.124Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F4"}
+{"at":"2026-12-18T01:16:09.952Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T01:21:52.662Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-18T01:26:22.978Z","arah":"TURUN","nilai":-0.56,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T01:31:35.115Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D3/E3/F4"}
+{"at":"2026-12-18T01:33:30.439Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T01:36:56.291Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T01:41:56.824Z","arah":"TURUN","nilai":-0.63,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T01:46:51.593Z","arah":"TURUN","nilai":-0.58,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T01:52:41.552Z","arah":"TURUN","nilai":-0.65,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T01:57:52.195Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D5/E3/F3"}
+{"at":"2026-12-18T02:00:55.895Z","arah":"TURUN","nilai":-0.65,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T02:02:21.503Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T02:08:59.639Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T02:11:46.385Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T02:16:30.745Z","arah":"TURUN","nilai":-0.58,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-18T02:21:55.470Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T02:24:30.972Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T02:28:04.162Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T02:34:22.829Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T02:36:43.426Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T02:38:57.143Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T02:40:31.402Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T02:44:32.304Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T02:45:52.261Z","arah":"NAIK","nilai":0.455,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T02:47:28.464Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T02:52:41.330Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T02:58:28.185Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T02:59:42.230Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-18T03:01:17.519Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T03:03:33.469Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T03:06:29.255Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-18T03:11:39.793Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T03:14:01.189Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T03:15:16.051Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T03:21:47.577Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T03:23:20.537Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-18T03:26:15.007Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D5/E2/F3"}
+{"at":"2026-12-18T03:32:10.159Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D3/E2/F3"}
+{"at":"2026-12-18T03:34:29.727Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T03:39:06.207Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T03:44:32.239Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T03:47:17.277Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-18T03:48:30.454Z","arah":"NAIK","nilai":0.483,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T03:54:35.764Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-18T03:55:35.963Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T03:58:11.683Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T04:02:44.096Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T04:06:45.020Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T04:12:08.090Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-18T04:16:57.986Z","arah":"NAIK","nilai":0.462,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D3/E2/F3"}
+{"at":"2026-12-18T04:20:03.452Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-18T04:27:59.695Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T04:29:54.091Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D3/E2/F3"}
+{"at":"2026-12-18T04:33:49.008Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T04:41:16.128Z","arah":"TURUN","nilai":-0.64,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T04:42:50.599Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T04:47:43.419Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T04:50:36.158Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T04:54:53.680Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T04:57:48.201Z","arah":"NAIK","nilai":0.399,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T04:59:01.867Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T04:59:43.570Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-18T05:00:21.097Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T05:02:18.850Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T05:06:00.114Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T05:07:32.991Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T05:08:35.549Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T05:09:11.231Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T05:10:32.292Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T05:13:11.271Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-18T05:13:52.008Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T05:14:34.771Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T05:22:56.782Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T05:31:09.701Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T05:37:52.171Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T05:40:59.622Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T05:42:22.102Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T05:46:03.895Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D3/E2/F3"}
+{"at":"2026-12-18T05:46:39.810Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T05:48:46.119Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-18T05:52:00.378Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-18T05:52:45.525Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-18T05:54:18.680Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T05:55:17.218Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-18T05:56:40.168Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T06:00:04.773Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T06:02:58.789Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T06:05:53.461Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T06:06:46.709Z","arah":"NAIK","nilai":0.406,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T06:08:57.869Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T06:11:43.078Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T06:15:25.720Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T06:16:07.610Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D3/E3/F4"}
+{"at":"2026-12-18T06:18:11.575Z","arah":"NAIK","nilai":0.469,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T06:24:38.937Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-18T06:30:40.842Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-18T06:34:25.345Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T06:36:49.751Z","arah":"NAIK","nilai":0.448,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-18T06:38:33.058Z","arah":"NAIK","nilai":0.49,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T06:40:09.836Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T06:42:41.911Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T06:46:38.881Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T06:50:23.195Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-18T06:50:59.205Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D3/E3/F3"}
+{"at":"2026-12-18T06:51:22.927Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T06:53:50.502Z","arah":"NAIK","nilai":0.497,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T06:57:00.516Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T06:58:19.965Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-18T07:01:37.121Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D3/E2/F3"}
+{"at":"2026-12-18T07:04:14.798Z","arah":"NAIK","nilai":0.455,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T07:09:01.368Z","arah":"NAIK","nilai":0.469,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T07:14:16.442Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T07:15:44.514Z","arah":"NAIK","nilai":0.455,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T07:17:07.381Z","arah":"NAIK","nilai":0.392,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T07:19:31.858Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T07:20:02.216Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-18T07:22:21.715Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T07:24:30.031Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T07:26:30.827Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T07:27:55.772Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D5/E2/F4"}
+{"at":"2026-12-18T07:30:52.357Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T07:33:42.520Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-18T07:36:38.591Z","arah":"TURUN","nilai":-0.66,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-18T07:43:17.159Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T07:51:12.601Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T07:56:21.105Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T08:01:38.111Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D3/E2/F3"}
+{"at":"2026-12-18T08:06:13.232Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T08:09:13.302Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T08:12:56.335Z","arah":"NAIK","nilai":0.434,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T08:19:49.684Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D5/E3/F3"}
+{"at":"2026-12-18T08:21:29.909Z","arah":"NAIK","nilai":0.469,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T08:25:05.007Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T08:26:32.494Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F3"}
+{"at":"2026-12-18T08:27:56.708Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T08:29:43.834Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T08:30:29.254Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T08:33:55.379Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T08:37:08.650Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T08:37:46.982Z","arah":"NAIK","nilai":0.399,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F3"}
+{"at":"2026-12-18T08:38:21.589Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T08:39:49.163Z","arah":"NAIK","nilai":0.441,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T08:46:32.725Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T08:58:32.759Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D5/E3/F3"}
+{"at":"2026-12-18T09:10:32.759Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T09:22:32.759Z","arah":"TURUN","nilai":-0.6,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-18T09:34:32.759Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D5/E2/F3"}
+{"at":"2026-12-18T09:41:00.213Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T09:41:33.740Z","arah":"NAIK","nilai":0.399,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T09:53:33.774Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T09:59:12.919Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E2/F3"}
+{"at":"2026-12-18T10:11:12.971Z","arah":"TURUN","nilai":-0.59,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T10:14:23.878Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T10:26:23.913Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T10:38:23.913Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T10:50:23.914Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T11:02:23.914Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T11:14:23.914Z","arah":"TURUN","nilai":-0.61,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T11:15:16.664Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T11:17:28.760Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T11:18:55.870Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T11:20:25.423Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T11:24:35.766Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E2/F4"}
+{"at":"2026-12-18T11:25:07.976Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T11:26:23.576Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T11:26:53.004Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E3/F3"}
+{"at":"2026-12-18T11:38:53.087Z","arah":"TURUN","nilai":-0.62,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T11:50:53.087Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T12:02:53.087Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T12:14:53.088Z","arah":"NAIK","nilai":0.413,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A12/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T12:26:53.087Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}
+{"at":"2026-12-18T12:38:53.116Z","arah":"NAIK","nilai":0.399,"vonis":"SINYAL TIPIS NAIK","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-18T12:50:53.116Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-18T13:02:53.117Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T13:14:53.175Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F4"}
+{"at":"2026-12-18T13:26:53.302Z","arah":"TURUN","nilai":-0.58,"vonis":"SINYAL LEMAH TURUN","gate":"PANIK","nHidup":"A11/B5/C4/D4/E3/F3"}
+{"at":"2026-12-18T13:38:53.303Z","arah":"NAIK","nilai":0.455,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T13:50:53.303Z","arah":"NAIK","nilai":0.42,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F4"}
+{"at":"2026-12-18T14:02:53.303Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T14:14:53.369Z","arah":"NAIK","nilai":0.427,"vonis":"SINYAL LEMAH NAIK","gate":"PANIK","nHidup":"A11/B5/C3/D4/E2/F3"}
+{"at":"2026-12-18T14:26:53.369Z","arah":"NETRAL","nilai":0,"vonis":"NETRAL — tak ada sinyal dari bukti lebar","gate":"PANIK","nHidup":"A11/B5/C3/D4/E3/F4"}

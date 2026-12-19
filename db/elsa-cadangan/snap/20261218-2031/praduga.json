@@ -1,0 +1,14 @@
+{
+ "at": "2026-12-18T20:31:30.635Z",
+ "koin": {
+  "ELSAUSDT": {
+   "at": "2026-12-18T20:31:30.635Z",
+   "venue": "bybit",
+   "hargaKini": 0.10564,
+   "legRingkas": "tanpa leg ≥2x pada 14 hari",
+   "vonis": "TANPA_LEG 0/100",
+   "nLuka": 0,
+   "luka": []
+  }
+ }
+}

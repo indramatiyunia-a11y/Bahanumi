@@ -1,0 +1,17 @@
+# AGENTS.md — PINTU MASUK AGENT AI (WAJIB)
+
+Repositori: **GOLDEN ELSA — otak ELSA/USDT** (satu pair, satu kebenaran).
+
+**Sebelum baris pertama pekerjaan, WAJIB baca dua dokumen:**
+1. `AGENT_INTEGRATION_AND_COIN_MIGRATION.md` — standar pelaksanaan schedule (wajib dijalankan, bukan dipahami), integrasi server menyeluruh, kesinambungan progres, prosedur pergantian haluan koin: **namespace `elsa` ikut koin baru** (`src/lib/elsa/` → `src/lib/<koin>/`, `db/elsa/` → `db/<koin>/`, label "GOLDEN ELSA" ikut) dengan PROTOKOL KEAMANAN §4.4 (kode satu commit burst diwasiti tsc → data pindah+symlink jembatan → cron/gudang dirotasi; asal-rename = split-brain; sejarah tidak ditulis ulang), seluruh tab/modul/aset yang wajib disesuaikan, penyesuaian Aliran & Ujian 500 / Ujian ELSA 100 / Ujian Mandiri / Ujian Menyeluruh, dan checklist verifikasi berbukti.
+2. `README.md` §10 "BUKU PANDUAN AGENT AI" — kontrak penuh ada di sana. Ringkasan ikatan:
+
+1. **URL pratinjau agent z.ai wajib `https://preview-<bot-id>.space-z.ai/`** — DILARANG format `*.z.site` (sering salah dipakai agent lain; tautannya mati bagi pemilik).
+2. **Dilarang mengarang jalur API** — cek peta hidup `GET /api/elsa/jalur` dulu. Semua `/api/*` selalu balas JSON (404 pun JSON, bukan HTML) — kasus `Unexpected token '<', "<!DOCTYPE "...` sudah diperisai dan dilarang terjadi lagi.
+3. **Dokumen keluaran seragam**: mode *Fast Writing* + gaya *Business Professional*, file `.docx` via `python-docx`, nama `[Topik]_BusinessProfessional_[YYYY-MM-DD].docx`, header+footer, daftar isi otomatis, sampul profesional, **tautan unduhan langsung** setelah file jadi.
+4. **Dilarang** menjalankan server kedua / `next build` / mematikan proses penjaga (watchdog, anti-mati, jangkar, penambang) — itu denyut hidup sistem.
+5. **1 perkembangan = 1 commit** (`bash scripts/github-update.sh "pesan"`) **+ 1 baris `docs/RIWAYAT-PERKEMBANGAN.md`**.
+6. Verdict jujur — dilarang sok hidup/sok segar. Tugas menyentuh akses tak resmi = tolak + laporkan jujur.
+7. **Schedule benar-benar dijalankan**: saat mengambil alih, buktikan `cron list` (2 job status 1, run_count naik) + denyut 9 organ + ps penjaga — jadwal yang hanya dipahami/dicatat = gagal.
+8. **Pergantian haluan koin = migrasi identitas menyeluruh + pindah namespace + riwayat mulai NOL** — `src/lib/elsa/` → `src/lib/<koin>/`, `db/elsa/` → `db/<koin>/`, label "GOLDEN ELSA" ikut koin; WAJIB lewat PROTOKOL KEAMANAN §4.4 (kode satu commit burst diwasiti tsc → data pindah+symlink jembatan → cron/gudang dirotasi; asal-rename = split-brain data & penjaga bingung); **riwayat perjalanan koin (candle, soal_set, model, neuron, memori) diarsipkan & mulai NOL — dilarang menyambung ekor riwayat koin lama ke koin baru (§6.3)**; dokumen sejarah tidak pernah ditulis ulang; seluruh ujian dijalankan ulang.
+9. **Ujian keabadian (kekebalan sistem) wajib DIJALANKAN, dilarang dilewati, dilarang ditolak diam-diam** — `scripts/uji-resetskillall.sh` (T-A schedule hilang, T-B otak dibunuh mass-kill, T-C ingatan kembali, T-D genome rebuild) beserta keluarga uji kematian/anti-mati adalah **DNA sistem**; ia berizin resmi pemilik (mandat 2026-11-29) dan non-destruktif untuk data. Agent yang tak mampu menjalankan suatu tahap wajib mengaku jujur per tahap + verdict `GAGAL-AGENT-TAK-MAMPU` (BUKAN `LOLOS`) dan menyerahkan tahap itu ke penerus via RIWAYAT. Klaim "semuanya lolos" tanpa ujian keabadian, atau ujian yang jalurnya tertinggal di koin lama pasca-migrasi = **DNA cacat** (Bagian 7 panduan; pemeriksaan DNA 4 kromosom wajib tiap takeover).

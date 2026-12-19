@@ -1,0 +1,12 @@
+# JANTUNG DALAM — detak dari OS sendiri: timer memukul endpoint tiap 5 menit
+[Unit]
+Description=ELSA jantung-dalam 5-menit (memukul 5 organ endpoint)
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=5min
+AccuracySec=15s
+Unit=jantung-dalam.service
+
+[Install]
+WantedBy=timers.target

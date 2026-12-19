@@ -1,0 +1,24 @@
+# JANTUNG DALAM — napas yang dijaga: server mati/hang 5 mnt → systemd menaikkan sendiri
+[Unit]
+Description=ELSA web (Next.js) — Restart=always + WatchdogSec (JANTUNG DALAM tuntutan 2)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/z/my-project
+# Jalankan server produksi/dev sesuai tubuh; jangan pipa-tee (log jurnal systemd)
+ExecStart=/bin/bash /home/z/my-project/dev.sh
+Restart=always
+RestartSec=5
+# WatchdogSec: bila layanan hang 300 dtk tanpa detak, systemd menganggap mati
+# dan memulai ulang (tuntutan 2 pemilik). sd_notify opsional — WatchdogSec
+# tetap mematikan proses bungkam karena jantung-dalam.timer memukul tiap 5 mnt.
+WatchdogSec=300
+KillSignal=SIGINT
+TimeoutStopSec=30
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,9 @@
+{"at":"2026-12-18T07:20:28.000Z","tahap":"MULAI","detail":{"skenario":"alamat lama tidak melayani (host .invalid) → alternatif venue ditembak nyata","db":"tidak disentuh"}}
+{"at":"2026-12-18T07:20:28.000Z","tahap":"BERTAHAN","detail":{"kemampuan":"candle-1d","alamat_lama_kode":200,"alamat_usang_kode":000000,"n_alternatif":2,"n_hidup":2,"hidup":" gate(200) mexc(200)","mati":""}}
+{"at":"2026-12-18T07:20:29.000Z","tahap":"BERTAHAN","detail":{"kemampuan":"candle-1m","alamat_lama_kode":200,"alamat_usang_kode":000000,"n_alternatif":2,"n_hidup":2,"hidup":" mexc(200) gate(200)","mati":""}}
+{"at":"2026-12-18T07:20:30.000Z","tahap":"BERTAHAN","detail":{"kemampuan":"ticker","alamat_lama_kode":200,"alamat_usang_kode":000000,"n_alternatif":2,"n_hidup":2,"hidup":" gate(200) mexc(200)","mati":""}}
+{"at":"2026-12-18T07:20:30.000Z","tahap":"BERTAHAN","detail":{"kemampuan":"funding","alamat_lama_kode":200,"alamat_usang_kode":000000,"n_alternatif":2,"n_hidup":2,"hidup":" bingx(200) gate(200)","mati":""}}
+{"at":"2026-12-18T07:20:31.000Z","tahap":"BERTAHAN","detail":{"kemampuan":"harga-agregat","alamat_lama_kode":200,"alamat_usang_kode":000000,"n_alternatif":2,"n_hidup":1,"hidup":" paprika(200)","mati":" blockscout(403)"}}
+{"at":"2026-12-18T07:20:31.000Z","tahap":"BERTAHAN","detail":{"kemampuan":"likuidasi-rest","alamat_lama_kode":200,"alamat_usang_kode":000000,"n_alternatif":1,"n_hidup":1,"hidup":" bybit-announcements(200)","mati":""}}
+{"at":"2026-12-18T07:20:31.000Z","tahap":"INGATAN-GITHUB","detail":{"push_terakhir":"2026-12-18T07:18:22.000Z","umur_jam":"0"}}
+{"at":"2026-12-18T07:20:31.000Z","tahap":"VERDIK","detail":{"hasil":"LULUS","bertahan":6,"kebutaan":0}}

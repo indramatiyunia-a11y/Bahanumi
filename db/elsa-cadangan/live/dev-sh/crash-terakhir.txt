@@ -1,0 +1,40 @@
+  342 |       const zai = await ZAI.create();
+> 343 |       const hasil = (await zai.functions.invoke('web_search', { query, num, recency_days: recency })) as unknown[];
+      |                      ^
+  344 |       return hasil.map((r) => {
+  345 |         const o = rec(r);
+  346 |         return {
+ GET /api/elsa 200 in 28ms (compile: 1717µs, render: 26ms)
+ GET /api/elsa 200 in 52ms (compile: 1905µs, render: 50ms)
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async searchSatu (src/lib/elsa/guru.ts:343:22)
+    at async panenBerita (src/lib/elsa/guru.ts:379:17)
+    at async denyutGuruLatar (src/lib/elsa/guru.ts:619:33)
+  341 |     try {
+  342 |       const zai = await ZAI.create();
+> 343 |       const hasil = (await zai.functions.invoke('web_search', { query, num, recency_days: recency })) as unknown[];
+      |                      ^
+  344 |       return hasil.map((r) => {
+  345 |         const o = rec(r);
+  346 |         return {
+ GET /api/elsa 200 in 74ms (compile: 24ms, render: 50ms)
+ POST /api/elsa 200 in 823ms (compile: 5ms, render: 817ms)
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async searchSatu (src/lib/elsa/guru.ts:343:22)
+    at async panenBerita (src/lib/elsa/guru.ts:379:17)
+    at async denyutGuruLatar (src/lib/elsa/guru.ts:619:33)
+  341 |     try {
+  342 |       const zai = await ZAI.create();
+> 343 |       const hasil = (await zai.functions.invoke('web_search', { query, num, recency_days: recency })) as unknown[];
+      |                      ^
+  344 |       return hasil.map((r) => {
+  345 |         const o = rec(r);
+  346 |         return {
+[guru] web_search gagal (3 percobaan): Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+ GET /api/elsa 200 in 53ms (compile: 14ms, render: 39ms)
+✓ Finished filesystem cache database compaction in 13.2s
+ GET /api/elsa/wallstreet 200 in 8.0s (compile: 1880µs, render: 8.0s)
+ GET /api/elsa/wallstreet 200 in 7.9s (compile: 29ms, render: 7.9s)
+ GET /api/elsa/nadi 200 in 50ms (compile: 5ms, render: 45ms)
+ GET /api/elsa/nadi 200 in 70ms (compile: 3ms, render: 67ms)
+ GET /api/elsa 200 in 85ms (compile: 20ms, render: 65ms)

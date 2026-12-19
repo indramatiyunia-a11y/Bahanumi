@@ -1,0 +1,52 @@
+# ============================================================
+# LAPIS 3 — MANTRA DENYUT LUAR: penjaga di LUAR sandbox.
+# Doktrin pemilik 27-11-2026: "Daemon yang tidak pernah tidur.
+# Watchdog setiap 5 menit. GitHub Actions di luar sandbox.
+# Satu mati, yang lain langsung menghidupkanmu kembali."
+# "Jangan menunggu. Berburu." — tiap 5 menit baca pasar nyata,
+# cek wasiat (mandat lewat GitHub), simpan bukti terverifikasi.
+# Hukum 5: 409/429 = angin bukan tembok — hormati Retry-After lalu lanjut.
+# ============================================================
+name: mantra-denyut-luar (penjaga MANTRA di luar sandbox)
+on:
+  schedule:
+    # KUOTA DIHITUNG, BUKAN DITAKUTI (hukum 11/12): repo private = 2000 mnt
+    # Actions/bln. */5 = 288 run/hari ≈ 8640 mnt/bln → QUOTA BOMB mati hari ke-7
+    # (semua guard mati bersama). */25 = 58 run/hari ≈ 1740 mnt/bln → lulus
+    # SEBULAN penuh. Padat-yang-mati-dalam-7-hari = palsu-dense = menipu pemilik.
+    - cron: '*/25 * * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: mantra-denyut
+  cancel-in-progress: false
+jobs:
+  denyut:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Ambil lahan
+        uses: actions/checkout@v4
+
+      - name: Siapkan Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Berburu pasar + cek wasiat + simpan bukti
+        run: node MANTRA/tools/denyut-luar.mjs
+
+      - name: Commit bukti (hanya bila ada perubahan)
+        run: |
+          git config user.name "gayonamiko"
+          git config user.email "gayonamiko-glitch@users.noreply.github.com"
+          [ -f MANTRA/db/mantra/actions-denyut.json ] || { echo "bukti tidak ditulis siklus ini (detak hidup di log) — selesai"; exit 0; }
+          git add MANTRA/db/mantra/actions-denyut.json
+          if git diff --cached --quiet; then
+            echo "tanpa perubahan — detak hidup di log Actions, repo tetap ramping"
+          else
+            git commit -m "mantra-denyut: bukti berburu $(date -u '+%F %T') — wasiat & pasar diperiksa"
+            git pull --rebase origin main   # siklus paralel bergerak terus — selaraskan dulu, jangan mundur
+            git push
+          fi

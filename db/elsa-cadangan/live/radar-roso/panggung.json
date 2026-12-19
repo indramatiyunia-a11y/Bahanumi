@@ -1,0 +1,91 @@
+{
+ "at": "2026-12-19T02:22:47.309Z",
+ "median": 0.10503,
+ "divergensiPct": 0.1999428734647261,
+ "hidup": 2,
+ "mati": 6,
+ "venues": [
+  {
+   "venue": "bitget",
+   "jenis": "FUTURES",
+   "status": "HIDUP",
+   "harga": 0.10503,
+   "divergensiPct": 0,
+   "funding": 0.00005,
+   "ms": 181,
+   "catatan": "ticker perp mix + fundingRate venue"
+  },
+  {
+   "venue": "mexc",
+   "jenis": "SPOT",
+   "status": "HIDUP",
+   "harga": 0.10482,
+   "divergensiPct": -0.1999428734647261,
+   "funding": null,
+   "ms": 152,
+   "catatan": "ticker spot venue"
+  },
+  {
+   "venue": "gate",
+   "jenis": "FUTURES",
+   "status": "MATI",
+   "harga": null,
+   "divergensiPct": null,
+   "funding": null,
+   "ms": 9000,
+   "catatan": "ditolak: The operation was aborted due to timeout — dilaporkan, bukan disembunyikan"
+  },
+  {
+   "venue": "gate",
+   "jenis": "SPOT",
+   "status": "MATI",
+   "harga": null,
+   "divergensiPct": null,
+   "funding": null,
+   "ms": 9001,
+   "catatan": "ditolak: The operation was aborted due to timeout — dilaporkan, bukan disembunyikan"
+  },
+  {
+   "venue": "bitget",
+   "jenis": "SPOT",
+   "status": "MATI",
+   "harga": null,
+   "divergensiPct": null,
+   "funding": null,
+   "ms": 81,
+   "catatan": "ditolak: HTTP 400 — dilaporkan, bukan disembunyikan"
+  },
+  {
+   "venue": "bingx",
+   "jenis": "FUTURES",
+   "status": "MATI",
+   "harga": null,
+   "divergensiPct": null,
+   "funding": null,
+   "ms": 14,
+   "catatan": "ditolak: HTTP 403 — dilaporkan, bukan disembunyikan"
+  },
+  {
+   "venue": "bybit",
+   "jenis": "FUTURES",
+   "status": "MATI",
+   "harga": null,
+   "divergensiPct": null,
+   "funding": null,
+   "ms": 20,
+   "catatan": "ditolak: HTTP 403 — dilaporkan, bukan disembunyikan"
+  },
+  {
+   "venue": "bybit",
+   "jenis": "SPOT",
+   "status": "MATI",
+   "harga": null,
+   "divergensiPct": null,
+   "funding": null,
+   "ms": 15,
+   "catatan": "ditolak: HTTP 403 — dilaporkan, bukan disembunyikan"
+  }
+ ],
+ "dasar": "CAMPURAN",
+ "vonis": "2 venue hidup · median $0.10503 · divergensi antar-panggung 0.20% · 6 venue MATI dilaporkan — satu koin bisa dihapus di satu platform tapi tetap berjalan di lain; keduanya fakta yang dibaca, bukan dipilih. harga saling terkunci rapat — panggung sependapat, tidak ada celah arbitrase yang menyala."
+}

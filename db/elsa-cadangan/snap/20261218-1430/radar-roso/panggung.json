@@ -1,0 +1,91 @@
+{
+ "at": "2026-12-18T14:29:25.061Z",
+ "median": 0.10599,
+ "divergensiPct": 0.37739409378243005,
+ "hidup": 7,
+ "mati": 1,
+ "venues": [
+  {
+   "venue": "bitget",
+   "jenis": "FUTURES",
+   "status": "HIDUP",
+   "harga": 0.10622,
+   "divergensiPct": 0.21700160392489298,
+   "funding": 0.000137,
+   "ms": 115,
+   "catatan": "ticker perp mix + fundingRate venue"
+  },
+  {
+   "venue": "bingx",
+   "jenis": "FUTURES",
+   "status": "HIDUP",
+   "harga": 0.10605,
+   "divergensiPct": 0.05660911406736908,
+   "funding": 0.000197,
+   "ms": 132,
+   "catatan": "mark price perp + funding venue"
+  },
+  {
+   "venue": "bybit",
+   "jenis": "FUTURES",
+   "status": "HIDUP",
+   "harga": 0.10603,
+   "divergensiPct": 0.03773940937824169,
+   "funding": 0.00005,
+   "ms": 199,
+   "catatan": "ticker linear perp + fundingRate venue"
+  },
+  {
+   "venue": "mexc",
+   "jenis": "SPOT",
+   "status": "HIDUP",
+   "harga": 0.10599,
+   "divergensiPct": 0,
+   "funding": null,
+   "ms": 379,
+   "catatan": "ticker spot venue"
+  },
+  {
+   "venue": "gate",
+   "jenis": "SPOT",
+   "status": "HIDUP",
+   "harga": 0.10596,
+   "divergensiPct": -0.02830455703368454,
+   "funding": null,
+   "ms": 272,
+   "catatan": "ticker spot venue"
+  },
+  {
+   "venue": "gate",
+   "jenis": "FUTURES",
+   "status": "HIDUP",
+   "harga": 0.1059,
+   "divergensiPct": -0.08491367110105362,
+   "funding": 0.00005,
+   "ms": 271,
+   "catatan": "mark price perp + funding_rate venue"
+  },
+  {
+   "venue": "bybit",
+   "jenis": "SPOT",
+   "status": "HIDUP",
+   "harga": 0.10582,
+   "divergensiPct": -0.160392489857537,
+   "funding": null,
+   "ms": 89,
+   "catatan": "ticker spot venue"
+  },
+  {
+   "venue": "bitget",
+   "jenis": "SPOT",
+   "status": "MATI",
+   "harga": null,
+   "divergensiPct": null,
+   "funding": null,
+   "ms": 113,
+   "catatan": "ditolak: HTTP 400 — dilaporkan, bukan disembunyikan"
+  }
+ ],
+ "dasar": "BUKTI",
+ "vonis": "7 venue hidup · median $0.10599 · divergensi antar-panggung 0.38% · 1 venue MATI dilaporkan — satu koin bisa dihapus di satu platform tapi tetap berjalan di lain; keduanya fakta yang dibaca, bukan dipilih. funding lintas venue: bitget 0.0137% · bingx 0.0197% · bybit 0.0050% · gate 0.0050% — tanda-tangan leverage tiap panggung DIBACA SEMUA, bukan satu."
+}

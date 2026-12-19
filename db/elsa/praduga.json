@@ -1,0 +1,14 @@
+{
+ "at": "2026-12-19T02:23:39.089Z",
+ "koin": {
+  "ELSAUSDT": {
+   "at": "2026-12-19T02:23:39.089Z",
+   "venue": "mexc",
+   "hargaKini": 0.10485,
+   "legRingkas": "tanpa leg ≥2x pada 14 hari",
+   "vonis": "TANPA_LEG 0/100",
+   "nLuka": 0,
+   "luka": []
+  }
+ }
+}

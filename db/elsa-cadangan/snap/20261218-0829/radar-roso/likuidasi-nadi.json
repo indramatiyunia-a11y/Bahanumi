@@ -1,0 +1,93 @@
+{
+ "at": "2026-12-18T08:28:33.626Z",
+ "koin": "ELSA",
+ "organ": "radar-roso-v4-organ2",
+ "koneksi": "MENDENGAR",
+ "venueHidup": 2,
+ "venue": {
+  "gate": {
+   "koneksi": "MENDENGAR",
+   "pesanTotal": 1002,
+   "kejadianKoin": 0,
+   "sambungUlang": 0,
+   "atTerakhir": "2026-12-18T08:28:22.892Z"
+  },
+  "bybit": {
+   "koneksi": "MENDENGAR",
+   "pesanTotal": 1001,
+   "kejadianKoin": 0,
+   "sambungUlang": 0,
+   "atTerakhir": null
+  }
+ },
+ "kejadianKoin": 0,
+ "pesanTotal": 2003,
+ "sambungUlang": 0,
+ "sejakLahir": "2026-12-18T02:54:50.711Z",
+ "klasterTerakhir": null,
+ "kejadian": [],
+ "f2": {
+  "hargaKini": 0.10572,
+  "klasterAtas": [],
+  "klasterBawah": [],
+  "magnetAtas": {
+   "harga": 0.11,
+   "jarakPct": 4.05,
+   "fuelUsd": null,
+   "dasar": "PERKIRAAN",
+   "nVenue": 0
+  },
+  "magnetBawah": {
+   "harga": 0.100434,
+   "jarakPct": -5,
+   "fuelUsd": null,
+   "dasar": "PERKIRAAN",
+   "nVenue": 0
+  },
+  "amunisiAtasUsd": 0,
+  "amunisiBawahUsd": 0,
+  "amunisiVenue": {
+   "atas": [],
+   "bawah": []
+  },
+  "episode": 1,
+  "poc": {
+   "harga": 0.105707,
+   "volumeUsd": 10653
+  },
+  "targetSerok": {
+   "arah": "ATAS",
+   "harga": 0.11,
+   "fuel": 0,
+   "dasar": "PERKIRAAN",
+   "nVenue": 0,
+   "venue": [],
+   "jarakPct": 4.05
+  },
+  "rumusTeks": "magnet = klaster likuidasi (rak 0.5% dari kejadian WS nyata, lintas venue Gate+Bybit) dengan fuel USD terbesar yang paling dekat dari harga kini; sisi bersaksi ≥2 venue = konfirmasi lintas pintu; senyap = jangkar psikologis PERKIRAAN (diakui)"
+ },
+ "oiCliff": {
+  "gate": {
+   "oiUsd": 1720193.783,
+   "drop5mPct": 0.1,
+   "nSampel": 30
+  },
+  "bybit": {
+   "oiUsd": 2972272.62,
+   "drop5mPct": 0.48,
+   "nSampel": 30
+  },
+  "bakarMassal": false,
+  "dasar": "INDIKASI",
+  "bukti": null
+ },
+ "hargaKini": 0.10572,
+ "catatanJujur": [
+  "sisi kejadian Gate ditentukan dari harga vs mark (PERKIRAAN) — Gate tidak menandai sisi; sisi kejadian Bybit = FAKTA venue (S=Buy → long dilikuidasi)",
+  "usd Bybit = size×bankruptcy price (linear perp, size koin); usd Gate = size×quanto×harga",
+  "dedupe Bybit: snapshot ulang saat reconnect tak digandakan (kunci T|v|p|S, jendela 120s)",
+  "oiCliff bakarMassal = INDIKASI (OI turun bisa pula posisi ditutup sukarela) — bukan karangan, dilabel",
+  "FAKTA probe 2026-12-18: Bitget tak sediakan likuidasi publik (REST 404) · OKX/HTX/MEXC/CoinEx tak melisting atau menolak · BingX tak sediakan stream likuidasi — kontribusi mereka di F1, bukan F2",
+  "klaster hanya dari kejadian yang tersiar kedua WS; likuidasi venue lain (tak sediakan publik) tak terlihat — NULL jujur"
+ ]
+}

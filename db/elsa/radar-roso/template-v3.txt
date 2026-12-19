@@ -1,0 +1,193 @@
+================================================================
+TEMPLATE POLOSAN — TAB RADAR ROSO
+pengendus niat likuidasi — FAKE LIQUIDATION AGENDA + MEKANIK DALANG
+versi template : radar-roso-template-v3
+tanggal cetak  : 2026-12-02
+sumber acuan   : mesin nyata scripts/radar-roso*.mjs + tab Radar Roso
+koin target    : ELSA — "KOINMU" di template ini artinya KOIN YANG DIPELAJARI,
+                 BUKAN ticker lain. Satu jalur, tidak diganti-ganti.
+                 (perintah pemilik 2026-12-02: koin lain = beda jalur, ditolak)
+================================================================
+
+ATURAN PEMAKAIAN (WAJIB, TANPA PENGECUALIAN)
+- Setiap tanda <...> adalah kolom kosong. Diisi angka/bukti NYATA,
+  bukan angka karangan.
+- FAKTA   : angka dari sumber yang bisa dibuka ulang (API publik,
+            chain, explorer). Wajib tulis sumber + waktu tariknya.
+- PERKIRAAN : hasil formula. Wajib tulis rumusnya di samping angka,
+            agar siapa pun bisa menghitung ulang.
+- Kolom yang belum tergali diisi NULL jujur — jangan diisi paksa.
+- Vonis arah tidak boleh menggantung: wajib jawab DORONG NAIK
+  atau DORONG TURUN, dengan alasan terukur.
+
+----------------------------------------------------------------
+BAGIAN 0 — IDENTITAS & KLAIM
+----------------------------------------------------------------
+nama tab      : radar roso
+koin tunggal  : ELSA/USDT (Base — kontrak 0x29cC30f9D113B356Ce408667aa6433589CeCBDcA)
+venue         : Gate futures+spot ELSA_USDT · BingX ELSA-USDT · MEXC ELSAUSDT
+mark price    : <angka>            waktu tarik: <ISO-8601>
+klaim         : MEKANIK DALANG — kita pelaku, bukan penonton.
+                Likuidasi long untuk menekan harga ke bawah,
+                likuidasi short untuk menekan harga ke atas.
+                Kedua likuidasi itu yang kita atur.
+tesis         : FAKE LIQUIDATION AGENDA — banyak posisi short
+                sengaja diciptakan untuk dilikuidasi; likuidasi
+                short adalah bahan bakar kenaikan harga. Begitu
+                juga sebaliknya: likuidasi long palsu dibuat
+                saat harga naik untuk menekannya turun.
+                Likuidasi yang terjadi itu TERENCANA, bukan
+                murni rugi salah posisi.
+
+----------------------------------------------------------------
+BAGIAN 1 — BAHAN SUMBER (wajib digali, bukan menunggu)
+----------------------------------------------------------------
+no | sumber                  | apa yang diambil        | status
+---+-------------------------+-------------------------+--------
+1  | Gate futures kontrak    | funding, OI, mark       | <HIDUP/MATI>
+2  | Gate contract_stats 5m  | OI, LSR, likuidasi      | <HIDUP/MATI>
+3  | Gate contract_stats 1h  | riwayat panjang         | <HIDUP/MATI>
+4  | Gate funding history    | 100 titik funding       | <HIDUP/MATI>
+5  | Gate spot order book    | dinding, imbalance      | <HIDUP/MATI>
+6  | Gate spot ticker        | harga acuan             | <HIDUP/MATI>
+7  | BingX perp OI           | premium lintas venue    | <HIDUP/MATI>
+8  | MEXC spot               | premium lintas venue    | <HIDUP/MATI>
+9  | Chain Base (eth_getLogs)| saldo & usia dompet     | <HIDUP/MATI>
+10 | Explorer sapu holder    | daftar pemegang top     | <HIDUP/MATI>
+11 | Pendengar WS likuidasi  | per-order realtime      | <HIDUP/MATI>
+12 | Sumber gelap terjadwal  | lapisan-4 (blog/mirror) | <HIDUP/MATI>
+
+----------------------------------------------------------------
+BAGIAN 2 — STRIP PASAR DERIVATIF (mentah, FAKTA)
+----------------------------------------------------------------
+harga spot terakhir : <angka>     perubahan 24j : <+-angka>%
+mark futures        : <angka>
+OI koin             : <angka>     OI USD        : <angka>
+funding kini        : <angka%>
+funding riwayat     : <r1@t1> <r2@t2> <r3@t3> ...
+LSR taker           : <angka>     LSR akun      : <angka>
+top trader long     : <angka>     top short     : <angka>
+delta OI 12 jam     : <+-angka%>
+taker skew 1 jam    : <angka>
+
+----------------------------------------------------------------
+BAGIAN 3 — MESIN ARAH / ARUS V1 (F1) — jawaban kepastian
+----------------------------------------------------------------
+prinsip  : arus = lawan sisi yang ramai. Kerumunan yang paling
+           ramai itulah bahan bakar berikutnya.
+arah     : <DORONG NAIK / DORONG TURUN>
+kepercayaan : <0-100>%
+BBM (bahan bakar market) : <0-100>
+tekanan atas : <jumlah sinyal>   tekanan bawah : <jumlah sinyal>
+rumus ringkas:
+  skor = w1*funding + w2*deltaOI + w3*LSR + w4*takerSkew
+       + w5*likuidasi riil + w6*serok/onchain + w7*momentum
+  NAIK  bila sisi short paling ramai + akumulasi spot terlihat
+  TURUN bila sisi long paling ramai + distribusi terlihat
+
+----------------------------------------------------------------
+BAGIAN 4 — MAGNET & BAHAN BAKAR LIKUIDASI (F2) — target serok
+----------------------------------------------------------------
+klaster atas  : <daftar harga & fuel USD>
+klaster bawah : <daftar harga & fuel USD>
+magnet atas   : harga <angka> (+<jarak>%)  fuel <USD>
+magnet bawah  : harga <angka> (-<jarak>%)  fuel <USD>
+amunisi atas  : <USD>    amunisi bawah : <USD>
+episode       : <nomor episode>
+POC volume    : <harga>  (volume <USD>)
+TARGET SEROK pasar : harga <angka> (<+-jarak>%) arah <ATAS/BAWAH>
+  rumus: magnet = klaster likuidasi dengan fuel USD terbesar
+         yang paling dekat dari harga kini.
+
+----------------------------------------------------------------
+BAGIAN 5 — DISKRIMINASI NIAT (F3) — umpan vs untung
+----------------------------------------------------------------
+jenis vonis sisi : <SHORT-UMPU-LIKUIDASI / SHORT-MURNI-UNTUNG /
+                    LONG-UMPU-LIKUIDASI / LONG-MURNI-UNTUNG>
+skor korban short  : <0-4>   skor untung short : <0-4>
+skor korban long   : <0-4>   skor untung long  : <0-4>
+bukti 1 : <kalimat bukti + angka sumbernya>
+bukti 2 : <kalimat bukti + angka sumbernya>
+bukti 3 : <kalimat bukti + angka sumbernya>
+teknik jawab : <IKUTI-BERUANG-ASLI / lainnya>
+pembeda: short UMPU diciptakan saat dompet besar akumulasi spot
+  (funding tipis, OI naik saat harga datar). short UNTUNG lahir
+  saat harga sudah jatuh deras (funding dalam, panik). Nah, beda!
+
+----------------------------------------------------------------
+BAGIAN 6 — TANGGA LEPAS DOMPET (F4) — kolom dompet hold v3
+----------------------------------------------------------------
+  SIAPA | DARI KAPAN | HARGA BELI | TARGET LEPAS | TARGET SEROK
+  ------+------------+------------+--------------+-------------
+  <0x..> | <tgl/usia> | <angka/NULL> | <xk=<harga>> | <harga>
+  <0x..> |            |              |              |
+  ... (satu baris per dompet, urut nilai terbesar)
+jenis tangga  : <FAKTA-BASIS-RANTAI / PERKIRAAN-JANGKAR-PSIKOLOGIS>
+jangkar       : <harga1> <harga2> <harga3> ...
+rumus target lepas per dompet:
+  FAKTA     : target = harga beli rantai x k, k=1.5/2/2.25/3
+  PERKIRAAN : target = jangkar psikologis terdekat di atas harga
+  label wajib: FAKTA (hijau) atau PERKIRAAN (amber) per baris.
+status perilaku: KOKOH / AKUMULASI / DISTRIBUSI / AKTIF / PROYEK
+
+----------------------------------------------------------------
+BAGIAN 7 — PAPAN PEMICU (F5) — status pemicu, bukan menunggu
+----------------------------------------------------------------
+nama pemicu | kondisi | ambang | nilai kini | status | arah
+------------+---------+--------+------------+--------+-----
+<FUNDING-..>| <teks>  | <+-x%> | <angka>    | <DINGIN/SENJATA/TERBAKAR> | <NAIK/TURUN>
+<OI-BERAT..>|         |        |            |        |
+<LSR-..>    |         |        |            |        |
+<SEROK..>   |         |        |            |        |
+<SPOT-..>   |         |        |            |        |
+pemicu terbakar  : <daftar nama>
+pemicu tersenjata: <daftar nama>
+koinsiden tangga : <jumlah>
+
+----------------------------------------------------------------
+BAGIAN 8 — VONIS DALANG (jawaban kepastian hari ini)
+----------------------------------------------------------------
+dorong        : <DORONG NAIK / DORONG TURUN / CONDONG-NAIK / CONDONG-BAWAH>
+teknik        : <IKUTI-BERUANG-ASLI / JAUHI-JEBAKAN / lainnya>
+alasan        : <kalimat utuh dengan angka>
+target serok  : <angka> (<+-jarak>%)   fuel <USD>
+kejujuran     : <daftar catatan FAKTA vs PERKIRAAN>
+
+----------------------------------------------------------------
+BAGIAN 9 — TAHAPAN AGENDA + AKSI HARI INI (playbook dalang)
+----------------------------------------------------------------
+tahap kini : <MENYIAPKAN / MEREDAH / MENARIK-PEMUAT / SEROK / SELESAI>
+rute NAIK  : short orang dipasang -> jadikan korban -> akumulasi
+             spot otomatis -> harga naik -> serok di magnet atas.
+rute TURUN : long orang ramai -> buat likuidasi long palsu ->
+             harga ditekan -> serok di magnet bawah.
+aksi hari ini (per $1.000): <tulis ekspektasi terukur, bukan motivasi>
+
+----------------------------------------------------------------
+BAGIAN 10 — KEJADIAN LIKUIDASI REALTIME (pendengar WS)
+----------------------------------------------------------------
+keadaan koneksi : <MENDENGAR/PUTUS>
+kejadian ELSA   : <jumlah>   pesan total : <jumlah>
+sambung ulang   : <jumlah>   sejak lahir : <jumlah>
+klaster terakhir: <sisi> <USD> @ <harga> @ <waktu>
+
+----------------------------------------------------------------
+BAGIAN 11 — KEJUJURAN RADAR + REGISTRI ORGAN
+----------------------------------------------------------------
+catatan jujur  : <satu baris per kelemahan data — tanpa dikitasi>
+organ 1 : radar-roso           siklus <300s>  pid <db/elsa/radar-roso/pid>
+         output db/elsa/radar-roso/radar.json
+organ 2 : radar-roso-likuidasi siklus <60s>   pid <.../pid-likuidasi>
+         output db/elsa/radar-roso/likuidasi-nadi.json
+organ 3 : radar-roso-dalang    siklus <300s>  pid <.../pid-dalang>
+         output db/elsa/radar-roso/dalang.json
+API     : GET /api/radar-roso/elsa  -> gabungan organ di atas + KEPUTUSAN FINAL
+          (dari semua itu MAKA akan gimana — jawaban akhir paling bawah tab)
+tab UI  : page.tsx -> TabRadarRoso (panel: mesin arah, vonis agenda,
+         tahapan + aksi hari ini, bakar-bahan, strip derivatif,
+         deret OI + likuidasi, kejadian likuidasi + bukti agenda,
+         penunggu serok, otak dalang, kejujuran radar)
+
+================================================================
+AKHIR TEMPLATE — kosong untuk diisi bukti, penuh untuk dijujuri.
+================================================================

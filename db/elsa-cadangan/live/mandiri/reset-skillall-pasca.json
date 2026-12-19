@@ -1,0 +1,16 @@
+{
+ "at": "2026-12-19T01:51:56Z",
+ "file_pra": 243,
+ "file_pasca": 243,
+ "hilang": [],
+ "utuh": 193,
+ "tumbuh": 30,
+ "ingatan": "UTUH",
+ "memori": {
+  "ledger": "3->3",
+  "ingatan": "2->2",
+  "events": "24->24",
+  "bukuCuan": "7->7"
+ },
+ "verdict": "NOL-HILANG"
+}

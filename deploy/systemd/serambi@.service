@@ -1,0 +1,19 @@
+# SERAMBI KEMBAR JANTUNG DALAM — dua tubuh saling jaga (persistent)
+# pasang kiri + kanan (tubuh sama: kiri & kanan berjalan berdampingan;
+# bila di host kedua/penyedia lain, jalankan kanan di sana — lihat README §NODE KEDUA)
+[Unit]
+Description=ELSA serambi kembar JANTUNG DALAM (sisi %i) — saling-jaga + pembangkit tubuh
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/z/my-project
+Environment=BASE_JAUH=http://127.0.0.1:3000
+ExecStart=/bin/bash /home/z/my-project/scripts/jantung-dalam.sh %i
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

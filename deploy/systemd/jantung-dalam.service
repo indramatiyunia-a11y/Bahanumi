@@ -1,0 +1,13 @@
+# JANTUNG DALAM — satu detak pinger lebar: 5 organ divonis hidup/matu sendiri
+[Unit]
+Description=ELSA jantung-dalam: pinger 5 organ (otak/bissbol/roso/wallstreet/nadi)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/z/my-project
+# pinger 5 organ + verdict jujur ke denyut.jsonl (oneshot — dipanggil timer tiap 5 mnt)
+ExecStart=/bin/bash -c 'BASE=http://127.0.0.1:3000; G=/home/z/my-project/db/elsa/jantung-dalam; mkdir -p "$G"; AT=$(date -u +%%Y-%%m-%%dT%%H:%%M:%%S.000Z); OK=0; R=""; for o in api/elsa api/elsa/bissbol api/elsa/radar-roso api/elsa/wallstreet api/elsa/nadi; do K=$(curl -s -o /dev/null -w "%%{http_code}" --max-time 8 "$BASE/$o" 2>/dev/null || true); [ "$K" = "200" ] && OK=$((OK+1)) || R="$R $o=$K"; done; printf "{\"at\":\"%s\",\"puluhan\":\"systemd-timer\",\"organHidup\":%d,\"organBisu\":\"%s\"}\n" "$AT" "$OK" "${R:- -}" >> "$G/denyut.jsonl"; [ "$OK" -lt 5 ] && bash /home/z/my-project/scripts/boot-penjaga.sh >> "$G/jdv-boot.out" 2>&1 || true; exit 0'
+
+[Install]
+WantedBy=multi-user.target

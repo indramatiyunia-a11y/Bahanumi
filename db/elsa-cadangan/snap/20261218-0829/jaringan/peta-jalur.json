@@ -1,0 +1,216 @@
+{
+ "at": "2026-12-18T08:28:21.058Z",
+ "kemampuan": [
+  {
+   "id": "candle-1d",
+   "label": "candle harian (arena/praduga/warisan)",
+   "nJalur": 3,
+   "nHidup": 3,
+   "hidup": [
+    "bybit(201ms)",
+    "gate(697ms)",
+    "mexc(284ms)"
+   ],
+   "mati": [],
+   "status": "LENGKAP",
+   "detikTerakhir": 697
+  },
+  {
+   "id": "candle-1h",
+   "label": "candle 1 jam (verifikasi hasil/lintasan)",
+   "nJalur": 3,
+   "nHidup": 3,
+   "hidup": [
+    "bybit(69ms)",
+    "gate(74ms)",
+    "mexc(187ms)"
+   ],
+   "mati": [],
+   "status": "LENGKAP",
+   "detikTerakhir": 187
+  },
+  {
+   "id": "candle-1m",
+   "label": "candle menit (bissbol pengadilan bola)",
+   "nJalur": 2,
+   "nHidup": 2,
+   "hidup": [
+    "bybit(119ms)",
+    "mexc(189ms)"
+   ],
+   "mati": [],
+   "status": "LENGKAP",
+   "detikTerakhir": 189
+  },
+  {
+   "id": "ticker",
+   "label": "harga hidup (median lintas venue)",
+   "nJalur": 3,
+   "nHidup": 3,
+   "hidup": [
+    "bybit(64ms)",
+    "gate(60ms)",
+    "mexc(70ms)"
+   ],
+   "mati": [],
+   "status": "LENGKAP",
+   "detikTerakhir": 70
+  },
+  {
+   "id": "funding",
+   "label": "funding rate derivatif",
+   "nJalur": 2,
+   "nHidup": 2,
+   "hidup": [
+    "bybit(61ms)",
+    "bingx(109ms)"
+   ],
+   "mati": [],
+   "status": "LENGKAP",
+   "detikTerakhir": 109
+  },
+  {
+   "id": "open-interest",
+   "label": "open interest (bahan bakar likuidasi)",
+   "nJalur": 2,
+   "nHidup": 2,
+   "hidup": [
+    "bybit(181ms)",
+    "gate(182ms)"
+   ],
+   "mati": [],
+   "status": "LENGKAP",
+   "detikTerakhir": 182
+  },
+  {
+   "id": "lsr",
+   "label": "long/short ratio akun ritel",
+   "nJalur": 1,
+   "nHidup": 1,
+   "hidup": [
+    "bybit(139ms)"
+   ],
+   "mati": [],
+   "status": "GENTING",
+   "detikTerakhir": 139
+  },
+  {
+   "id": "likuidasi-rest",
+   "label": "likuidasi riil Gate (REST pembanding WS)",
+   "nJalur": 1,
+   "nHidup": 1,
+   "hidup": [
+    "gate(118ms)"
+   ],
+   "mati": [],
+   "status": "GENTING",
+   "detikTerakhir": 118
+  },
+  {
+   "id": "pengumuman",
+   "label": "pengumuman listing venue (kalender otomatis)",
+   "nJalur": 2,
+   "nHidup": 1,
+   "hidup": [
+    "bybit-announcements(90ms)"
+   ],
+   "mati": [
+    {
+     "nama": "binance-cms",
+     "catatan": "HTTP 400"
+    }
+   ],
+   "status": "GENTING",
+   "detikTerakhir": 256
+  },
+  {
+   "id": "harga-agregat",
+   "label": "harga agregator independen (pembanding venue)",
+   "nJalur": 2,
+   "nHidup": 2,
+   "hidup": [
+    "llama(283ms)",
+    "paprika(243ms)"
+   ],
+   "mati": [],
+   "status": "LENGKAP",
+   "detikTerakhir": 283
+  },
+  {
+   "id": "onchain-base",
+   "label": "on-chain Base (holder/supply/terbakar)",
+   "nJalur": 2,
+   "nHidup": 2,
+   "hidup": [
+    "blockscout-token(226ms)",
+    "blockscout-holders(440ms)"
+   ],
+   "mati": [],
+   "status": "LENGKAP",
+   "detikTerakhir": 440
+  },
+  {
+   "id": "berita",
+   "label": "berita RSS (guru/wallstreet konteks)",
+   "nJalur": 3,
+   "nHidup": 3,
+   "hidup": [
+    "google-news-elsa(45ms)",
+    "cointelegraph(41ms)",
+    "decrypt(31ms)"
+   ],
+   "mati": [],
+   "status": "LENGKAP",
+   "detikTerakhir": 45
+  },
+  {
+   "id": "makro",
+   "label": "makro (FNG + TVL chain)",
+   "nJalur": 2,
+   "nHidup": 2,
+   "hidup": [
+    "alternative-me-fng(828ms)",
+    "llama-chains(26ms)"
+   ],
+   "mati": [],
+   "status": "LENGKAP",
+   "detikTerakhir": 828
+  }
+ ],
+ "alarm": [
+  {
+   "at": "2026-12-18T08:28:18.904Z",
+   "kemampuan": "lsr",
+   "status": "GENTING",
+   "teks": "JALUR GENTING — tinggal bybit hidup;  mati — satu perubahan alamat lagi = kebutaan"
+  },
+  {
+   "at": "2026-12-18T08:28:19.022Z",
+   "kemampuan": "likuidasi-rest",
+   "status": "GENTING",
+   "teks": "JALUR GENTING — tinggal gate hidup;  mati — satu perubahan alamat lagi = kebutaan"
+  },
+  {
+   "at": "2026-12-18T08:28:19.278Z",
+   "kemampuan": "pengumuman",
+   "status": "GENTING",
+   "teks": "JALUR GENTING — tinggal bybit-announcements hidup; binance-cms mati — satu perubahan alamat lagi = kebutaan"
+  }
+ ],
+ "ringkas": {
+  "nKemampuan": 13,
+  "nLengkap": 10,
+  "nGenting": 3,
+  "nPadam": 0,
+  "nJalurHidup": 27
+ },
+ "catatan": "3 kemampuan GENTING + 0 PADAM — lihat alarm; cari penyedia pengganti tanpa kunci sebelum jalur terakhir putus",
+ "ringkas2": {
+  "catatan": "peta jalur selesai",
+  "nKemampuan": 13,
+  "nLengkap": 10,
+  "nGenting": 3,
+  "nPadam": 0,
+  "nJalurHidup": 27
+ }
+}

@@ -1,0 +1,466 @@
+{
+ "mulai": "2026-11-27T03:52:53Z",
+ "tonggakDitus": [
+  {
+   "at": "2026-11-27T03:52:53Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1203.65
+  },
+  {
+   "at": "2026-11-27T04:18:09Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1169.77
+  },
+  {
+   "at": "2026-11-27T04:20:27Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1178.78
+  },
+  {
+   "at": "2026-11-27T04:26:54Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1168.69
+  },
+  {
+   "at": "2026-11-27T04:35:38Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1172.17
+  },
+  {
+   "at": "2026-11-27T05:39:17Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1149.95
+  },
+  {
+   "at": "2026-11-27T07:40:41Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1183.83
+  },
+  {
+   "at": "2026-11-27T07:48:21Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1169.41
+  },
+  {
+   "at": "2026-11-27T08:02:08Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1171.81
+  },
+  {
+   "at": "2026-11-27T15:39:11Z",
+   "tonggak": 3000,
+   "dariEkuitas": 2486.36
+  },
+  {
+   "at": "2026-11-27T16:04:14Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1239.82
+  },
+  {
+   "at": "2026-11-27T16:18:35Z",
+   "tonggak": 3000,
+   "dariEkuitas": 2440.95
+  },
+  {
+   "at": "2026-11-28T00:03:35Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1201.68
+  },
+  {
+   "at": "2026-11-28T09:49:12Z",
+   "tonggak": 3000,
+   "dariEkuitas": 2407.45
+  },
+  {
+   "at": "2026-11-28T09:54:56Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1199.53
+  },
+  {
+   "at": "2026-11-28T11:24:40Z",
+   "tonggak": 3000,
+   "dariEkuitas": 2332.75
+  },
+  {
+   "at": "2026-11-28T11:47:42Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1156.05
+  },
+  {
+   "at": "2026-11-28T15:35:12Z",
+   "tonggak": 3000,
+   "dariEkuitas": 2182.82
+  },
+  {
+   "at": "2026-11-28T20:44:24Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1083.7
+  },
+  {
+   "at": "2026-11-28T22:17:34Z",
+   "tonggak": 3000,
+   "dariEkuitas": 2118.25
+  },
+  {
+   "at": "2026-11-29T00:04:23Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1046.87
+  },
+  {
+   "at": "2026-11-29T03:15:52Z",
+   "tonggak": 3000,
+   "dariEkuitas": 2069.33
+  },
+  {
+   "at": "2026-11-29T03:16:08Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1039.68
+  },
+  {
+   "at": "2026-11-29T04:33:38Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1975.45
+  },
+  {
+   "at": "2026-11-29T05:40:59Z",
+   "tonggak": 1000,
+   "dariEkuitas": 986.39
+  },
+  {
+   "at": "2026-11-29T05:45:41Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1952.79
+  },
+  {
+   "at": "2026-11-29T05:51:29Z",
+   "tonggak": 1000,
+   "dariEkuitas": 972.96
+  },
+  {
+   "at": "2026-11-29T09:20:59Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1002.34
+  },
+  {
+   "at": "2026-11-29T09:21:27Z",
+   "tonggak": 1000,
+   "dariEkuitas": 994.93
+  },
+  {
+   "at": "2026-11-29T09:31:59Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1008.33
+  },
+  {
+   "at": "2026-11-29T09:36:40Z",
+   "tonggak": 1000,
+   "dariEkuitas": 998.28
+  },
+  {
+   "at": "2026-11-29T09:38:23Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1002.43
+  },
+  {
+   "at": "2026-11-29T10:49:29Z",
+   "tonggak": 1000,
+   "dariEkuitas": 999.68
+  },
+  {
+   "at": "2026-11-29T10:50:49Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1007.18
+  },
+  {
+   "at": "2026-11-29T10:57:08Z",
+   "tonggak": 1000,
+   "dariEkuitas": 999.49
+  },
+  {
+   "at": "2026-11-29T11:01:53Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1910.4
+  },
+  {
+   "at": "2026-11-29T11:07:26Z",
+   "tonggak": 1000,
+   "dariEkuitas": 953.58
+  },
+  {
+   "at": "2026-11-29T11:27:52Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1855.57
+  },
+  {
+   "at": "2026-11-29T11:43:18Z",
+   "tonggak": 1000,
+   "dariEkuitas": 926.72
+  },
+  {
+   "at": "2026-11-29T12:50:56Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1818.71
+  },
+  {
+   "at": "2026-11-29T13:11:03Z",
+   "tonggak": 1000,
+   "dariEkuitas": 904.17
+  },
+  {
+   "at": "2026-11-29T13:29:35Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1884.28
+  },
+  {
+   "at": "2026-11-29T13:30:03Z",
+   "tonggak": 1000,
+   "dariEkuitas": 940.54
+  },
+  {
+   "at": "2026-11-29T15:24:00Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1737.95
+  },
+  {
+   "at": "2026-11-29T15:40:57Z",
+   "tonggak": 1000,
+   "dariEkuitas": 863.75
+  },
+  {
+   "at": "2026-11-29T20:01:12Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1723.68
+  },
+  {
+   "at": "2026-11-29T20:45:01Z",
+   "tonggak": 1000,
+   "dariEkuitas": 859.94
+  },
+  {
+   "at": "2026-11-29T21:14:53Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1720.37
+  },
+  {
+   "at": "2026-11-29T21:23:20Z",
+   "tonggak": 1000,
+   "dariEkuitas": 852.27
+  },
+  {
+   "at": "2026-11-30T00:47:54Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1789.24
+  },
+  {
+   "at": "2026-11-30T00:48:59Z",
+   "tonggak": 1000,
+   "dariEkuitas": 892.42
+  },
+  {
+   "at": "2026-11-30T02:41:34Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1746.49
+  },
+  {
+   "at": "2026-11-30T03:04:11Z",
+   "tonggak": 1000,
+   "dariEkuitas": 863.62
+  },
+  {
+   "at": "2026-11-30T04:03:41Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1726.57
+  },
+  {
+   "at": "2026-11-30T04:05:14Z",
+   "tonggak": 1000,
+   "dariEkuitas": 859.7
+  },
+  {
+   "at": "2026-11-30T06:42:53Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1737.07
+  },
+  {
+   "at": "2026-11-30T06:43:36Z",
+   "tonggak": 1000,
+   "dariEkuitas": 862.15
+  },
+  {
+   "at": "2026-11-30T07:03:45Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1680.57
+  },
+  {
+   "at": "2026-11-30T07:04:26Z",
+   "tonggak": 1000,
+   "dariEkuitas": 842.07
+  },
+  {
+   "at": "2026-11-30T07:10:22Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1640.17
+  },
+  {
+   "at": "2026-11-30T07:10:49Z",
+   "tonggak": 1000,
+   "dariEkuitas": 828.37
+  },
+  {
+   "at": "2026-11-30T07:25:50Z",
+   "tonggak": 2000,
+   "dariEkuitas": 1546.22
+  },
+  {
+   "at": "2026-11-30T07:36:02Z",
+   "tonggak": 1000,
+   "dariEkuitas": 770.74
+  },
+  {
+   "at": "2026-11-30T08:45:22Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1488.41
+  },
+  {
+   "at": "2026-11-30T08:58:45Z",
+   "tonggak": 1000,
+   "dariEkuitas": 741.71
+  },
+  {
+   "at": "2026-11-30T18:13:25Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1477.2
+  },
+  {
+   "at": "2026-11-30T18:23:47Z",
+   "tonggak": 1000,
+   "dariEkuitas": 736.6
+  },
+  {
+   "at": "2026-12-01T03:13:44Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1462.58
+  },
+  {
+   "at": "2026-12-01T03:14:00Z",
+   "tonggak": 1000,
+   "dariEkuitas": 728.48
+  },
+  {
+   "at": "2026-12-01T04:36:07Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1381.37
+  },
+  {
+   "at": "2026-12-01T06:52:54Z",
+   "tonggak": 1000,
+   "dariEkuitas": 687.64
+  },
+  {
+   "at": "2026-12-01T08:03:53Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1344.87
+  },
+  {
+   "at": "2026-12-01T10:40:37Z",
+   "tonggak": 1000,
+   "dariEkuitas": 683.26
+  },
+  {
+   "at": "2026-12-01T10:41:57Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1292.54
+  },
+  {
+   "at": "2026-12-01T10:45:37Z",
+   "tonggak": 1000,
+   "dariEkuitas": 668.1
+  },
+  {
+   "at": "2026-12-01T10:50:41Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1311.5
+  },
+  {
+   "at": "2026-12-01T10:57:25Z",
+   "tonggak": 1000,
+   "dariEkuitas": 653.9
+  },
+  {
+   "at": "2026-12-01T11:33:38Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1207.1
+  },
+  {
+   "at": "2026-12-01T11:36:04Z",
+   "tonggak": 1000,
+   "dariEkuitas": 597.85
+  },
+  {
+   "at": "2026-12-02T01:21:46Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1214.88
+  },
+  {
+   "at": "2026-12-02T01:22:14Z",
+   "tonggak": 1000,
+   "dariEkuitas": 600.16
+  },
+  {
+   "at": "2026-12-02T03:03:22Z",
+   "tonggak": 1500,
+   "dariEkuitas": 1186.19
+  },
+  {
+   "at": "2026-12-02T05:41:30Z",
+   "tonggak": 1000,
+   "dariEkuitas": 581.98
+  },
+  {
+   "at": "2026-12-02T11:10:28Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1095.33
+  },
+  {
+   "at": "2026-12-02T11:42:48Z",
+   "tonggak": 1000,
+   "dariEkuitas": 540.9
+  },
+  {
+   "at": "2026-12-02T13:31:32Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1065.39
+  },
+  {
+   "at": "2026-12-02T13:47:11Z",
+   "tonggak": 1000,
+   "dariEkuitas": 527.74
+  },
+  {
+   "at": "2026-12-02T13:51:25Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1042.97
+  },
+  {
+   "at": "2026-12-02T14:26:15Z",
+   "tonggak": 1000,
+   "dariEkuitas": 514.86
+  },
+  {
+   "at": "2026-12-02T14:36:00Z",
+   "tonggak": 1170,
+   "dariEkuitas": 1010.96
+  },
+  {
+   "at": "2026-12-02T21:38:37Z",
+   "tonggak": 1000,
+   "dariEkuitas": 500.22
+  }
+ ],
+ "puncak": 2486.36,
+ "puncakAt": "2026-11-27T15:39:11Z",
+ "ekuitasKini": 414.19,
+ "at": "2026-12-18T20:31:22Z",
+ "cuanTotalPct": -58.58,
+ "tujuanMutlak": 100000000
+}

@@ -1,0 +1,48 @@
+{
+ "at": "2026-12-19T02:22:39.262Z",
+ "atPayload": "2026-12-19T02:22:39.247Z",
+ "umurPayloadDetik": 0,
+ "strukturValid": "8/8",
+ "rincian": [
+  {
+   "atribut": "at",
+   "valid": true
+  },
+  {
+   "atribut": "hargaKini>0",
+   "valid": true
+  },
+  {
+   "atribut": "kacamata",
+   "valid": true
+  },
+  {
+   "atribut": "dinding orderbook",
+   "valid": true
+  },
+  {
+   "atribut": "faseAktif",
+   "valid": true
+  },
+  {
+   "atribut": "bendera",
+   "valid": true
+  },
+  {
+   "atribut": "exitLiq",
+   "valid": true
+  },
+  {
+   "atribut": "kejutan7hari",
+   "valid": true
+  }
+ ],
+ "stale": false,
+ "duplikat": false,
+ "keluaran": {
+  "hargaKini": 0.10482,
+  "fase": "FASE 4 · EXIT BESAR — pihak besar menjual ke permintaan retail",
+  "nBendera": 5
+ },
+ "catatan": "alur proses utuh: payload → validasi struktur → pengolahan → keluaran"
+}

@@ -1,0 +1,245 @@
+==========================================================
+RADAR ROSO — TEMPLATE POLOSAN (TXT)
+MICAPROFITA-ELSA · radar-roso v1..v4 · hukum 36/37/39/41
+disalin setia dari organ hidup: src/lib/elsa/radar-roso.ts
+==========================================================
+
+ATURAN FILE INI:
+- POLOS: tanpa warna, tanpa grafik, tanpa UI — diisi manual tangan.
+- Semua slot dalam [KURUNG] diisi. Yang tak terbaca ditulis BUTA.
+- Setiap angka diberi label dasar: BUKTI / ASUMSI / CAMPURAN.
+- Cara pakai: salin BAGIAN 7 (lembar isi harian) per hari per aset.
+
+----------------------------------------------------------
+BAGIAN 1 — DOKTRIN (dilarang dibaca setengah)
+----------------------------------------------------------
+TESIS INTI:
+  dunia umum : "koin naik karena squeeze; squeeze kebetulan."
+  RADAR ROSO : "short DIPASANG UNTUK dimakan. likuidasi =
+                bahan bakar yang direncanakan. korban likuidasi
+                adalah BUKTI agenda, bukan berita kalah-menang."
+
+SIKLUS PENUH — 4 TAHAP (tesis FAKE LIQUIDATION LONG):
+  TAHAP 1 POMPA    — harga DIREDAH: likuidasi short dibakar
+                     jadi bensin naik.
+  TAHAP 2 PUNCAK   — kerumunan DIPANCING long saat harga
+                     terbang (korban masuk gedung).
+  TAHAP 3 TURUNKAN — harga DITURUNKAN: likuidasi LONG PALSU
+                     dibuat SENGAJA — jual berantai korbannya
+                     jadi bensin turun, darah panik dipungut.
+  TAHAP 4 SEROK    — dompet tua MENGISI LAGI di dasar;
+                     panggung dibersihkan untuk siklus berikut.
+
+KALIMAT KUNCI:
+  "kita tidak melihat pasar dari segi harga — kita melihat
+   AKSI leverage + mengendus aksi exchange dan dompet yang
+   sadar lebih dahulu."
+
+DISIPLIN DASAR:
+  bukti dari candle/OI/funding/on-chain. kalibrasi ambang
+  & bobot = ASUMSI dilabel. yang tak terbaca = BUTA —
+  tidak pernah dikarang. jawaban lemah pun dijawab.
+
+----------------------------------------------------------
+BAGIAN 2 — MESIN v1: AGENDA (hukum 36)
+----------------------------------------------------------
+AGENDA (0..100) = 0.25·BBT + 0.25·TTM + 0.20·SPW
+                + 0.15·EXS + 0.10·FRV + 0.05·SRC
+
+  BBT (0.25) BAHAN BAKAR TERPASANG
+     short padat + OI naik + magnet sweep di atas harga.
+     sub-bobot: 0.4·funding tertekan + 0.3·OI delta 7d
+     (OI naik 25% = penuh) + 0.3·magnet sweep <=6% di atas harga.
+  TTM (0.25) TERTELAN-TAPI-MENANG
+     sweep ditelan <=3 jam dan tanah tetap dipertahankan.
+  SPW (0.20) DOMPET SEROK
+     untung terongkok tapi TIDAK JUAL — bersiap hari serok.
+  EXS (0.15) ABSORPSI GUDANG
+     volume besar tak menggeser harga = penyerap diam.
+  FRV (0.10) KATUP FUNDING
+     kerumunan dipancing short (LSR jual >> beli) = munisi.
+  SRC (0.05) SUMBER LANGKA
+     jalur terang & jalur gelap yang terlacak hidup.
+
+----------------------------------------------------------
+BAGIAN 3 — MESIN v2: ARAH (hukum 37) — JAWABAN KEPASTIAN
+----------------------------------------------------------
+DORONG (0..100) = 100 x (0.30·fuelAhead + 0.25·holdWall
+                        + 0.20·absorpsi + 0.25·bait)
+SERET  (0..100) = 100 x (0.35·fuelBelow + 0.25·panenAktif
+                        + 0.25·trappedLong + 0.15·tekananJual)
+SKOR = DORONG - SERET  (-100..+100) → arah DIPUTUS,
+       tidak pernah menolak menjawab.
+
+  fuelAhead  : bahan bakar di atas (klaster likuidasi short <=6%)
+  holdWall   : dinding hold (dompet tahan; 25% supply = dinding penuh)
+  absorpsi   : penyerap diam (volume besar, harga tak geser)
+  bait       : umpan terpasang (katup funding + skew short)
+  fuelBelow  : bahan bakar di bawah (klaster panen long <=6%)
+  panenAktif : panen long berjalan (pemulihan kilat terukur)
+  trappedLong: long terkurung (ritel terpojok)
+  tekananJual: tekanan jual terukur
+
+Pembacaan skor:
+  skor > 0   → DORONG_KE_ATAS
+  skor < 0   → SERET_KE_BAWAH
+  skor ~ 0   → SEIMBANG (sebut kecenderungan tipisnya)
+
+Zona tujuan dihitung dari klaster magnet sweep NYATA
+(BUKTI candle), bukan garis TA: harga DIBAWA ke tempat
+likuidasi paling gemuk.
+
+Keyakinan: PASTI_TERUKUR / TERUKUR / LEMAH_TETAP_DIJAWAB.
+
+----------------------------------------------------------
+BAGIAN 4 — MESIN v3: DALANG (hukum 39) — KITA YANG ATUR
+----------------------------------------------------------
+1) TARGET LEPAS dompet tua:
+   alamat → label → sikap → holding → cost basis →
+   target lepas DARI [x] KE [y] → jarak [%].
+   rantaian hitung ditulis (BUKTI/CAMPURAN/ASUMSI).
+
+2) ZONA SEROK:
+   dari [x] ke [y] — diambil dari klaster panen nyata.
+
+3) GOLONGAN (siapa yang diatur):
+   BAIT   (0..100) — golongan korban/umpan
+   PROFIT (0..100) — golongan panen
+   dominan: BAIT / PROFIT / DUA_GOLONGAN → keputusan 1 kalimat.
+
+4) SENJATA (2 arah):
+   SERET_SHORT — menyeret short ke klaster likuidasi
+                 (bahan bakar naik)
+   TEKAN_LONG  — menekan long ke klaster panen
+                 (bahan bakar turun)
+   status tiap senjata: TERBAKAR / SIAP_TEMBAK / BAHAN_KURANG
+   pemicu harga: dari [x] ke [y] + mekanisme bertahap.
+
+----------------------------------------------------------
+BAGIAN 5 — MESIN v4: SIKLUS (hukum 41) — PASCA NAIK, DITURUNKAN
+----------------------------------------------------------
+FAKE_LONG (0..100) = SUM(bobot·sinyal) / SUM(bobot)
+
+  POMPA_TERUKUR 0.20 — puncak 336-jam vs dasar, ambang +20%
+  LONG_MASUK    0.20 — LSR/funding: ritel masuk long
+  DITURUNKAN    0.20 — -15% dari puncak + tekanan jual
+  LIKU_LONG     0.22 — panen 72 jam/3 + klaster <=6%
+                       + pemulihan kilat
+  OI_GUGUR      0.10 — OI -8% sekitar panen (forced close)
+  SEROK_INTAI   0.08 — absorpsi + dinding tahan mengintai
+
+FASE DIPUTUS dari tangga kondisi
+(turunkan > pompa > puncak > serok; fallback sisi terkuat):
+  POMPA_BAHAN_BAKAR
+  PUNCAK_LONG_BERGEMUK
+  TURUNKAN_LIKU_LONG_PALSU
+  SEROK_AKUMULASI_ULANG
+
+ETA fase berikutnya ditulis 1 kalimat, tetap diberi walau lemah.
+
+----------------------------------------------------------
+BAGIAN 6 — DETEKTOR SWEEP + TANGGA VERDICT + SUMBER
+----------------------------------------------------------
+DETEKTOR SWEEP (bahan BUKTI semua mesin):
+  zz        = clamp(0.35 x median range harian, 1.2%, 5.0%)
+  SEROK ATAS  : wick atas >= zz, ditelan <=3 jam, tanah
+                dipertahankan → short dimakan sebagai bensin naik.
+  PANEN BAWAH : wick bawah >= zz, dikembalikan >=60% dalam
+                <=3 jam → long dipanen, darah panik dipungut.
+  OI ±4 jam di sekitar kejadian; OI <= -3% = forced close (BUKTI).
+  PEMICU HIDUP: candle terakhir menelan short & tanah bertahan
+                → likuidasi berjalan sebagai bahan bakar SEKARANG.
+
+TANGGA VERDICT (naik satu per satu — dilarang melompat):
+  TENANG           (netral) — agenda belum tersusun.
+  BISIK            (amber)  — agenda mulai terdengar;
+                              bahan bakar menumpuk.
+  MERENCANAKAN     (ungu)   — likuidasi sedang disiapkan;
+                              panggung dibangun, korban diundang.
+  BAHAN_BAKAR_SIAP (merah)  — kayu bakar tersusun; tinggal korek.
+  SEROK            (merah)  — korek digesek; likuidasi berjalan
+                              sebagai mesin pemanjangan harga.
+
+SUMBER TERLACAK (catat status HIDUP/MATI/USANG + latensi):
+  TERANG:
+    [ ] venue derivatif — funding / OI / LSR (Bybit linear)
+    [ ] dompet-hold on-chain — dinding tahan % supply
+    [ ] Yuyanaka-Buyoka (blogspot perintah)
+  GELAP:
+    [ ] DexScreener rantai Base (harga gelap)
+    [ ] RPC Base langsung (gudang vesting)
+  HUKUM SUMBER: satu sumber = rumor; dua sumber = sinyal.
+
+----------------------------------------------------------
+BAGIAN 7 — LEMBAR ISI HARIAN (salin per hari per aset)
+----------------------------------------------------------
+
+=== RADAR ROSO — [YYYY-MM-DD HH:MM WIB] ===
+ASET            : [COIN/PAIR]
+HARGA KINI      : [0.0000]     MODE: [PENUH/DEGRADED]
+
+--- v1 AGENDA ---
+BBT /0.25       : [00]  (funding [0.0000%] · OI 7d [0%] · magnet<=6%: [0/0])
+TTM /0.25       : [00]  (sweep<=3jam 14h: atas [0] · bawah [0])
+SPW /0.20       : [00]  (dompet tahan: [0] = [0.00]% supply)
+EXS /0.15       : [00]  (kandel absorpsi 14h: [0])
+FRV /0.10       : [00]  (LSR jual [0%] vs beli [0%])
+SRC /0.05       : [00]  (terang [0/3] hidup · gelap [0/2] hidup)
+AGENDA          : [00/100]
+
+--- v2 ARAH ---
+DORONG          : [00]  (fuelAhead [00] · holdWall [00] · absorpsi [00] · bait [00])
+SERET           : [00]  (fuelBelow [00] · panenAktif [00] · trappedLong [00] · tekananJual [00])
+SKOR            : [+00] → ARAH: [DORONG_KE_ATAS / SERET_KE_BAWAH / SEIMBANG]
+ZONA SEROK      : dari [0.0000] ke [0.0000]  (dasar: [BUKTI/CAMPURAN/ASUMSI])
+KONDISI/ETA     : [1 kalimat]
+
+--- v3 DALANG ---
+DOMPET TUA      : [0x...] · label [-] · lepas [0.0000 → 0.0000] (+[0]%)
+SENJATA SERET_SHORT : [TERBAKAR/SIAP_TEMBAK/BAHAN_KURANG] pemicu [0.0000 → 0.0000]
+SENJATA TEKAN_LONG  : [TERBAKAR/SIAP_TEMBAK/BAHAN_KURANG] pemicu [0.0000 → 0.0000]
+GOLONGAN        : [BAIT / PROFIT / DUA_GOLONGAN] — [1 kalimat keputusan]
+
+--- v4 SIKLUS ---
+FAKE_LONG       : [00/100]
+FASE            : [POMPA_BAHAN_BAKAR / PUNCAK_LONG_BERGEMUK / TURUNKAN_LIKU_LONG_PALSU / SEROK_AKUMULASI_ULANG]
+TANGGA          : pompa [hidup/mati] · puncak [hidup/mati] · turunkan [hidup/mati] · serok [hidup/mati]
+ETA BERIKUT     : [1 kalimat]
+
+--- VERDICT & PEMICU ---
+VERDICT         : [TENANG / BISIK / MERENCANAKAN / BAHAN_BAKAR_SIAP / SEROK]
+PEMICU HIDUP    : [YA/TIDAK] — [teks candle terakhir]
+YANG TERLIHAT   : [apa yang pasar lihat hari ini]
+YANG DICURIGAI  : [apa yang radar baca di baliknya]
+
+==========================================================
+
+BAGIAN 8 — TEMPLATE ALERT (kirim saat verdict berubah)
+
+[RADAR ROSO · {VERDICT}] {ASET} — {1 kalimat pesan}
+harga {x} · agenda {n}/100 · arah {skor ±n} · fase {v4}
+bahan bakar: atas {n}% | bawah {n}% · pemicu: {YA/TIDAK}
+yang terlihat: {...} · yang dicurigai: {...}
+
+----------------------------------------------------------
+BAGIAN 9 — REGISTRI DOMPET TERPANTAU (tambah baris bebas)
+
+ALAMAT          LABEL      SIKAP   HOLDING   %SUPPLY  CATATAN
+[0x...]         [-]        [tahan] [0]       [0.00]   [lepas di ...]
+[0x...]         [-]        [akum]  [0]       [0.00]   [mengisi di dasar ...]
+
+----------------------------------------------------------
+BAGIAN 10 — DISIPLIN (GARIS MERAH — jangan dihapus)
+
+1. radar memberi ARAH bahan bakar, bukan harga entry.
+2. skor tinggi = gas menumpuk — TUNGGU SUMBU, jangan buru.
+3. setelah harga sudah terbang, yang buru jadi bahan
+   bakar tahap 3 (FAKE LIQUIDATION LONG).
+4. jangan naikkan skor karena ingin sinyal — BUKTI dulu,
+   ASUMSI diberi label.
+5. yang tak terbaca = BUTA. dikarang = organ mati.
+6. satu sumber = rumor; dua sumber = sinyal.
+7. jurnal kosong = radar tidur. hari NETRAL pun dicatat.
+
+template ini polos sengaja — diisi dengan BUKTI,
+bukan dengan keyakinan.

@@ -1,0 +1,48 @@
+# ============================================================
+# MICAPROFITA-ELSA · denyut-luar — LAPIS 3 PENJAGA (di LUAR sandbox)
+# Mandat pemilik 2026-11-27: "Daemon yang tidak pernah tidur.
+# Watchdog setiap 5 menit. GitHub Actions di luar sandbox.
+# Satu mati, yang lain langsung menghidupkanmu kembali."
+#
+# Tugas: mendenyutkan /api/elsa di platform tiap 15 menit — jantung
+# dalam tak boleh tidur karena lalu lintas sepi. Bukti pelaksanaan:
+# riwayat run di tab Actions GitHub (tidak mengarang, terverifikasi).
+# Hukum 5: 409/429 = angin bukan tembok — hormati Retry-After lalu lanjut.
+# ============================================================
+name: denyut-luar (penjaga di luar sandbox)
+on:
+  workflow_dispatch: {}  # tombol alarm manual — nol biaya kuota
+  # KUOTA DIHITUNG (hukum 11/12): tugas denyut-luar diambil alih MANTRA
+  # (*/25, lebih kaya: berburu pasar + cek wasiat + bukti). Schedule dihapus
+  # agar dua jantung luar tidak membakar kuota ganda → kedua-duanya mati
+  # hari ke-20. Denyut-luar tetap siap sebagai alarm manual/dispatch.
+permissions: {}
+jobs:
+  denyut:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Denyutkan /api/elsa (3 percobaan, hormati Retry-After)
+        run: |
+          URL="https://preview-chat-c3b5f2b2-c986-494c-a24f-cf4a781efc30.space-z.ai/api/elsa"
+          KODE=000
+          for i in 1 2 3; do
+            H=$(mktemp)
+            KODE=$(curl -s -o /tmp/payload.json -D "$H" -w '%{http_code}' --max-time 90 "$URL" 2>/dev/null || echo 000)
+            echo "denyut-$i: HTTP $KODE"
+            if [ "$KODE" = "429" ] || [ "$KODE" = "409" ]; then
+              TUNGGU=$(awk 'tolower($1)=="retry-after:"{print $2}' "$H" | tr -d '\r' | head -1); TUNGGU=${TUNGGU:-30}
+              echo "limit=$KODE — hormati Retry-After ${TUNGGU}s (limit hanyalah angin)"
+              rm -f "$H"; sleep "$TUNGGU"; continue
+            fi
+            rm -f "$H"
+            [ "$KODE" = "200" ] && break
+            sleep 15
+          done
+          if [ "$KODE" = "200" ]; then
+            DETAK=$(python3 -c "import json;d=json.load(open('/tmp/payload.json'));print((d.get('wasiatV11') or {}).get('detakKe','-'))" 2>/dev/null || echo '-')
+            ORGAN=$(python3 -c "import json;d=json.load(open('/tmp/payload.json'));m=(d.get('jiwaV10') or {}).get('malas') or {};print(f\"{m.get('hidup','-')}/{m.get('total','-')} hidup, {m.get('bahaya','-')} BAHAYA\")" 2>/dev/null || echo '-')
+            echo "DENYUT LULUS: platform hidup (HTTP 200), wasiat detakKe=$DETAK, organ $ORGAN"
+          else
+            echo "DENYUT GAGAL: HTTP $KODE setelah 3 percobaan — ALARM: platform tak respons dari luar sandbox"
+            exit 1
+          fi

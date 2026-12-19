@@ -1,0 +1,5 @@
+{"at":"2026-12-19T00:41:58Z","jalur":"/api/elsa?ringkas","fase":"dingin-ringkas","http":200,"laluDetik":0.225157,"byte":207,"sandiUmurDetik":36}
+{"at":"2026-12-19T00:41:59Z","jalur":"/api/elsa","fase":"dingin-penuh","http":200,"laluDetik":0.134587,"byte":163006,"sandiUmurDetik":36}
+{"at":"2026-12-19T00:43:04Z","jalur":"/api/elsa","fase":"sandi-terakhir","http":200,"laluDetik":0.128710,"byte":163938,"sandiUmurDetik":null}
+{"at":"2026-12-19T00:43:04Z","jalur":"/api/elsa?ringkas","fase":"sandi-ringkas","http":200,"laluDetik":0.121282,"byte":207,"sandiUmurDetik":60}
+{"at":"2026-12-19T00:43:04Z","jalur":"/api/elsa/kesehatan","fase":"kesehatan","http":200,"laluDetik":0.393364,"byte":778,"sandiUmurDetik":null}
